@@ -129,33 +129,27 @@ button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border
 <input type="text" id="reqTotal" readonly placeholder="Will show automatically - Example: 11200">
 <label>📸 Take Your Real Photo (Selfie):</label>
 <input type="file" id="selfie" accept="image/*" capture="user">
-     <!-- PHOTO PREVIEW - CUSTOMER SEES THEIR PHOTO BEFORE SUBMIT -->
-<div style="margin-top:12px; text-align:center;">
-  <img id="photoPreview" src="" alt="" style="display:none; width:100%; max-width:320px; height:auto; border-radius:12px; border:2px solid #ddd;">
-  <p id="photoHint" style="font-size:13px; color:#666;">Your photo will appear here after you choose it</p>
-</div>
-
 <script>
-  // Show photo immediately when customer picks it
-  const photoInput = document.querySelector('input[type="file"]');
-  const photoPreview = document.getElementById('photoPreview');
-  const photoHint = document.getElementById('photoHint');
-
-  if (photoInput) {
-    photoInput.addEventListener('change', function() {
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('input[type="file"]').forEach(function(input) {
+    input.addEventListener('change', function() {
       const file = this.files[0];
       if (!file) return;
       const reader = new FileReader();
+      const thisInput = this;
       reader.onload = function(e) {
-        photoPreview.src = e.target.result;
-        photoPreview.style.display = 'block';
-        photoHint.textContent = 'This is your photo - is this correct? If yes, click Submit below.';
-        photoHint.style.color = 'green';
-        photoHint.style.fontWeight = 'bold';
+        let img = thisInput.nextElementSibling;
+        if (!img || img.tagName !== 'IMG') {
+          img = document.createElement('img');
+          img.style.cssText = 'display:block; width:100%; max-width:320px; border-radius:12px; margin-top:8px; border:2px solid #ddd;';
+          thisInput.after(img);
+        }
+        img.src = e.target.result;
       };
       reader.readAsDataURL(file);
     });
-  }
+  });
+});
 </script>
 <label>📸 Item Photo - FRONT:</label>
 <input type="file" id="itemFront" accept="image/*" capture="environment">
