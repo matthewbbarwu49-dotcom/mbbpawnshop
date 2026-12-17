@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>M.B.B Pawn & His Sister Shop - Monrovia</title>
+<title>M.B.B and K.B Pawn Shop - Monrovia</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 body{font-family:Arial;margin:0;padding:10px;background-image:url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200');background-size:cover;background-position:center;background-attachment:fixed}
@@ -35,7 +35,7 @@ button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border
 <div class="header">
 <img src="owner.jpg" class="left" alt="Owner">
 <div style="text-align:center;flex:1;padding:0 10px;">
-<h1>M.B.B PAWN SHOP</h1>
+<h1>M.B.B and K.B PAWN SHOP</h1>
 <p style="margin:5px 0;">Monrovia, Liberia | Fast cash in 10 minutes</p>
 <p style="margin:5px 0;">Call 0772321110 | Open Mon - Sat 8am - 6pm</p>
 <div style="margin-top:8px;">
@@ -62,7 +62,7 @@ button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border
 <!-- ===== ABOUT THE BUSINESS ===== -->
 <div id="about" class="box">
 <h2>🏢 About The Business</h2>
-<p><b>M.B.B Pawn Shop</b> was founded in Monrovia, Liberia by Matthew B. Barwu and his sister Kormla Barwu, to help ordinary people get fast cash in emergency without going to bank.
+<p><b>M.B.B and K.B Pawn Shop</b> was founded in Monrovia, Liberia by Matthew B. Barwu and his sister Kormla Barwu, to help ordinary people get fast cash in emergency without going to bank.
      You bring your phone, TV, Generator, Ice Box or Laptop, we give you cash in 10 minutes. You pay back with only 12% profit and collect your item back. 
      No long paper, no bank stress.</p>
 <h3>💰 Funding Of The Business</h3>
@@ -82,7 +82,7 @@ button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border
 </p>
 <h3>👥 Founders & Managers</h3>
 <div class="team">
-<div><img src="founder.jpg"><br><b>Founder / CEO</b><br>Matthew B. Barwu<br>Founder of M.B.B & His Sister Pawn Shop</div>
+<div><img src="founder.jpg"><br><b>Founder / CEO</b><br>Matthew B. Barwu<br>Founder of M.B.B and K.B Pawn Shop</div>
 <div><img src="owner.jpg"><br><b>Manager</b><br>Manager - St. Michael Junction Japen Freeway, Grass Field Commounity, Montserrado County. <br>Handles daily cash & items</div>
 <div><img src="manager.jpg"><br><b>Assistant Manager</b><br>Handles customers & records</div>
 </div>
@@ -129,6 +129,34 @@ button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border
 <input type="text" id="reqTotal" readonly placeholder="Will show automatically - Example: 11200">
 <label>📸 Take Your Real Photo (Selfie):</label>
 <input type="file" id="selfie" accept="image/*" capture="user">
+     <!-- PHOTO PREVIEW - CUSTOMER SEES THEIR PHOTO BEFORE SUBMIT -->
+<div style="margin-top:12px; text-align:center;">
+  <img id="photoPreview" src="" alt="" style="display:none; width:100%; max-width:320px; height:auto; border-radius:12px; border:2px solid #ddd;">
+  <p id="photoHint" style="font-size:13px; color:#666;">Your photo will appear here after you choose it</p>
+</div>
+
+<script>
+  // Show photo immediately when customer picks it
+  const photoInput = document.querySelector('input[type="file"]');
+  const photoPreview = document.getElementById('photoPreview');
+  const photoHint = document.getElementById('photoHint');
+
+  if (photoInput) {
+    photoInput.addEventListener('change', function() {
+      const file = this.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        photoPreview.src = e.target.result;
+        photoPreview.style.display = 'block';
+        photoHint.textContent = 'This is your photo - is this correct? If yes, click Submit below.';
+        photoHint.style.color = 'green';
+        photoHint.style.fontWeight = 'bold';
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+</script>
 <label>📸 Item Photo - FRONT:</label>
 <input type="file" id="itemFront" accept="image/*" capture="environment">
 <label>📸 Item Photo - BACK:</label>
@@ -145,7 +173,7 @@ button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border
 <div id="successBox" class="success">
 <h2>✅ SUCCESS! ✅</h2>
 <p id="successText"></p>
-<p>📞 <b>Call This Number For Directions:</b><br><span class="phone">0772321110</span></p>
+<p>📞 <b>Call These Numbers For Directions:</b><br><span class="phone">0772321110 or 0761413871</span></p>
 <p>📍 <b>Bring your item to St. Michael Junction Japen Freeway, Grass Field Commounity, Montserrado County.</b><br>Bring the item to exchange for the money you want.</p>
 <a id="waBtn" href="#" target="_blank" style="display:block;background:#25D366;color:white;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px;">💬 Click Here To Notify Sammie On WhatsApp - This Is From Your Site</a>
 <p style="font-size:13px;margin-top:10px;">Step 1: We saved your request on this site.<br>Step 2: Click the green WhatsApp button above to notify Matthew B. Barwu immediately. Your photos are saved on site, send them again on WhatsApp if asked.</p>
