@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>M.B.B Pawn Shop - Monrovia</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body{font-family:Arial;margin:0;padding:10px;background-image:url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200');background-size:cover;background-position:center;background-attachment:fixed}
+.header{display:flex;align-items:center;justify-content:space-between;background:#0a1a2f;color:white;padding:10px;border-radius:10px 10px 0 0}
+.header img{width:110px;height:110px;object-fit:cover;border:4px solid #FFD700}
+.header img.left{border-radius:50%}
+.header img.right{border-radius:10px}
+.header h1{margin:0;color:#FFD700;font-size:26px}
+.yellowbar{background:#FFD700;text-align:center;padding:8px;border-radius:0 0 10px 10px;font-weight:bold}
+.yellowbar a{color:black;text-decoration:none;margin:0 8px}
+.hero{background-image:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200');background-size:cover;background-position:center;border-radius:15px;margin-top:15px;padding:40px 20px;text-align:center;color:white;text-shadow:2px 2px 5px black}
+.box{background:rgba(255,255,255,0.96);padding:20px;border-radius:15px;margin-top:15px;box-shadow:0 2px 10px #ccc}
+label{display:block;margin-top:15px;font-weight:bold}
+input,select{width:100%;padding:12px;margin-top:5px;border:2px solid #ddd;border-radius:10px;font-size:16px;box-sizing:border-box}
+button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border-radius:10px;font-size:18px;font-weight:bold;margin-top:20px}
+.agree{background:#fff3cd;border:2px solid orange;padding:15px;border-radius:10px;margin-top:15px;font-size:17px;line-height:1.6;display:none}
+.success{background:#e8f8ef;border:3px solid green;padding:20px;border-radius:15px;margin-top:20px;text-align:center;display:none}
+.success h2{color:green;font-size:26px;margin:0}
+.phone{font-size:22px;font-weight:bold;color:#0a7a42}
+.note{background:#e8f8ef;padding:12px;border-radius:10px;margin-top:10px}
+.items{display:flex;gap:10px;flex-wrap:wrap;text-align:center}
+.items div{flex:1;min-width:100px;background:#f9f9f9;padding:10px;border-radius:10px}
+.items img{width:100%;height:80px;object-fit:cover;border-radius:8px}
+.team{display:flex;gap:10px;flex-wrap:wrap;text-align:center}
+.team div{flex:1;min-width:130px;background:#f9f9f9;padding:10px;border-radius:10px}
+.team img{width:100%;height:130px;object-fit:cover;border-radius:10px;border:3px solid #FFD700}
+</style>
+</head>
+<body>
+
+<div class="header">
+<img src="owner.jpg" class="left" alt="Owner">
+<div style="text-align:center;flex:1;padding:0 10px;">
+<h1>M.B.B PAWN SHOP</h1>
+<p style="margin:5px 0;">Monrovia, Liberia | Fast cash in 10 minutes</p>
+<p style="margin:5px 0;">Call 0772321110 | Open Mon - Sat 8am - 6pm</p>
+<div style="margin-top:8px;">
+<span style="background:#25D366;padding:5px 10px;border-radius:5px;font-size:13px;">WhatsApp</span>
+<span style="background:#1877F2;padding:5px 10px;border-radius:5px;font-size:13px;">Facebook</span>
+<span style="background:#FF0000;padding:5px 10px;border-radius:5px;font-size:13px;">YouTube</span>
+<span style="background:black;padding:5px 10px;border-radius:5px;font-size:13px;">TikTok</span>
+</div>
+</div>
+<img src="logo.jpg" class="right" alt="Logo">
+</div>
+<div class="yellowbar"><a href="#items">Items We Accept</a> | <a href="#calc">Calculator</a> | <a href="#about" onclick="showAbout()">About The Business</a> | <a href="#rules">Rules</a></div>
+
+<div class="hero">
+<h2 style="font-size:30px;margin:0;">🤝 YOU GIVE PHONE - WE GIVE CASH!</h2>
+<p style="font-size:18px;font-weight:bold;">You bring item, we give you money in 10 minutes.<br>Pay back + 12% only, collect your item back.</p>
+<div style="display:flex;justify-content:center;gap:10px;margin-top:15px;flex-wrap:wrap;">
+<div style="background:rgba(0,0,0,0.6);padding:15px;border-radius:10px;flex:1;min-width:120px;">📱<br><b>1. You Bring Phone</b><br>Or TV, Generator, Ice Box</div>
+<div style="background:rgba(10,122,66,0.85);padding:15px;border-radius:10px;flex:1;min-width:120px;">💰<br><b>2. We Give Cash</b><br>50% or 60% of value</div>
+<div style="background:rgba(255,215,0,0.9);color:black;padding:15px;border-radius:10px;flex:1;min-width:120px;text-shadow:none;">✅<br><b>3. You Pay Back</b><br>10000 = 11200 LRD<br>Collect your item</div>
+</div>
+</div>
+
+<!-- ===== ABOUT THE BUSINESS ===== -->
+<div id="about" class="box">
+<h2>🏢 About The Business</h2>
+<p><b>M.B.B Pawn Shop</b> was founded in Monrovia, Liberia by Matthew B. Barwu and his sister Kormla Barwu, to help ordinary people get fast cash in emergency without going to bank.
+     You bring your phone, TV, Generator, Ice Box or Laptop, we give you cash in 10 minutes. You pay back with only 12% profit and collect your item back. 
+     No long paper, no bank stress.</p>
+<h3>💰 Funding Of The Business</h3>
+<p>This business is funded by its founders from their own savings. The money we give you is from our own fund, not bank loan. That is why we can give you cash fast and keep interest low at 12% only. As business grows, we put profit back into the fund to help more people.</p>
+<h3>⚙️ How It Runs</h3>
+<h3>⚙️ How It Runs</h3>
+<p>
+1. The customer brings the item and a ID card.<br>
+2. We inspect the item - FRONT, BACK, LEFT, and RIGHT - and we check that the ID photo matches the customer's selfie.<br>
+3. We agree on the value of the item. We give you 50% or 60% of the item's value in cash.<br>
+4. The customer takes the cash, and we keep the item safe in our shop.<br>
+5. The customer pays back the total amount - for example, if you take 10,000 LRD, you pay back 11,200 LRD - and collects the item.<br>
+6. If the customer does not pay on time, we will call and remind you for one day only.<br>
+7. If the item is not collected by the owner 3 days after the agreed payment date, we will add an extra 5% to the 12%. Your total payback will then be 17%. No exceptions.<br>
+8. If the person still does not pay after 2 weeks, we will add another 12% to the 12%. Your total payback will then be 24%.<br>
+9. If no payment is made after one month, we will have no choice but to sell the item in order to recover the money and help other customers.
+</p>
+<h3>👥 Founders & Managers</h3>
+<div class="team">
+<div><img src="founder.jpg"><br><b>Founder / CEO</b><br>Matthew B. Barwu<br>Founder of M.B.B Pawn Shop</div>
+<div><img src="owner.jpg"><br><b>Manager</b><br>Manager - St. Michael Junction Japen Freeway, Grass Field Commounity, Montserrado County. <br>Handles daily cash & items</div>
+<div><img src="manager.jpg"><br><b>Assistant Manager</b><br>Handles customers & records</div>
+</div>
+<p style="font-size:13px;">YOU CAN BRING ANY VALUE JUST ANYTHING THAT IS VERY GOOD.</p>
+</div>
+
+<div id="items" class="box">
+<h2>Items We Accept</h2>
+<div class="items">
+<div><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"><br>Phones</div>
+<div><img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400"><br>TVs</div>
+<div><img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400"><br>Fridges / Ice Box</div>
+<div><img src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=400"><br>Generators</div>
+</div>
+<p>We also accept: Laptops, Freezers, Watches, and more.</p>
+</div>
+
+<div id="calc" class="box">
+<h2>🧮 1. Calculate Your Loan - 12% Only</h2>
+<p>We can give you <b>50% or 60%</b> of your item value.</p>
+<label>What Item Are You Bringing?</label>
+<input type="text" id="itemType" placeholder="Example: iPhone 11, TV 43 inch, Generator, Ice Box">
+<label>What Is Your Item Value? (LRD)</label>
+<input type="number" id="itemValue" placeholder="Example: 50000" oninput="showMax()">
+<p id="maxMsg" class="note">Type your item value to see how much we can give you.</p>
+<label>How Much Money Do You Want? (LRD)</label>
+<input type="number" id="wantMoney" placeholder="Example: 10000" oninput="showAgree()">
+<div id="agreeBox" class="agree"></div>
+</div>
+
+<div class="box">
+<h2>📝 2. Fill Your Information</h2>
+<label>Full Name:</label>
+<input type="text" id="fullName" placeholder="Your full name">
+<label>Phone Number:</label>
+<input type="text" id="custPhone" placeholder="0772-...">
+<label>Date of Birth:</label>
+<input type="date" id="dob">
+<label>Your Location:</label>
+<input type="text" id="location" placeholder="Example: Congo Town">
+<label>Amount You Want (LRD):</label>
+<input type="number" id="reqAmount" placeholder="Example: 10000" oninput="syncAmounts()">
+<label>Amount You Will Pay Back Total (12% Included):</label>
+<input type="text" id="reqTotal" readonly placeholder="Will show automatically - Example: 11200">
+<label>📸 Take Your Real Photo (Selfie):</label>
+<input type="file" id="selfie" accept="image/*" capture="user">
+<label>📸 Item Photo - FRONT:</label>
+<input type="file" id="itemFront" accept="image/*" capture="environment">
+<label>📸 Item Photo - BACK:</label>
+<input type="file" id="itemBack" accept="image/*" capture="environment">
+<label>📸 Item Photo - LEFT SIDE:</label>
+<input type="file" id="itemLeft" accept="image/*" capture="environment">
+<label>📸 Item Photo - RIGHT SIDE:</label>
+<input type="file" id="itemRight" accept="image/*" capture="environment">
+<label>🪪 Take Photo Of Your ID Card:</label>
+<input type="file" id="idPhoto" accept="image/*" capture="environment">
+<p style="font-size:13px;color:red;">ID photo and Selfie must NOT be same photo. Must be real.</p>
+<button onclick="submitRequest()">Send Request To M.B.B ✅</button>
+<p id="formMsg"></p>
+<div id="successBox" class="success">
+<h2>✅ SUCCESS! ✅</h2>
+<p id="successText"></p>
+<p>📞 <b>Call This Number For Directions:</b><br><span class="phone">0772321110</span></p>
+<p>📍 <b>Bring your item to St. Michael Junction Japen Freeway, Grass Field Commounity, Montserrado County.</b><br>Bring the item to exchange for the money you want.</p>
+<a id="waBtn" href="#" target="_blank" style="display:block;background:#25D366;color:white;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px;">💬 Click Here To Notify Sammie On WhatsApp - This Is From Your Site</a>
+<p style="font-size:13px;margin-top:10px;">Step 1: We saved your request on this site.<br>Step 2: Click the green WhatsApp button above to notify Matthew B. Barwu immediately. Your photos are saved on site, send them again on WhatsApp if asked.</p>
+</div>
+</div>
+
+<div id="rules" class="box">
+<h2>📜 Rules</h2>
+<p>1. Bring item + ID Card<br>2. 12% profit on money you take<br>3. If you take 10000 LRD, you pay back 11200 LRD<br>4. Pay on time to get your item back</p>
+</div>
+
+<div class="box" style="text-align:center;">
+<a href="#" onclick="openAdmin()" style="color:#999;font-size:12px;">Admin Login (Only Owner)</a>
+</div>
+
+<div id="adminBox" class="box" style="display:none;">
+<h2>🔒 Admin - Only You - See Requests FIRST On Site</h2>
+<p id="adminCount"></p>
+<div id="adminList"></div>
+<button onclick="clearAll()" style="background:red;">Clear All Requests</button>
+</div>
+
+<script>
+function showAbout(){document.getElementById('about').scrollIntoView({behavior:'smooth'});}
+function showMax(){let v=Number(document.getElementById('itemValue').value);if(v>0){let fifty=v*50/100;let sixty=v*60/100;document.getElementById('maxMsg').innerHTML="✅ Good! Your item is "+v+" LRD.<br>We can give you <b>50% = "+fifty+" LRD</b> or <b>60% = "+sixty+" LRD</b>.";}}
+function showAgree(){let want=Number(document.getElementById('wantMoney').value);let value=Number(document.getElementById('itemValue').value);let item=document.getElementById('itemType').value||"your item";if(want>0){let interest=want*12/100;let total=want+interest;let max=value*60/100;let box=document.getElementById('agreeBox');box.style.display="block";if(value>0 && want>max){box.innerHTML="❌ Sorry! Your item is "+value+" LRD. We can only give you maximum <b>"+max+" LRD (60%)</b>. Please type "+max+" or less.";return;}box.innerHTML="📈 <b>Do You Agree?</b><br>If you take <b>"+want+" LRD</b> for "+item+",<br>12% profit is <b>"+interest+" LRD</b>,<br>✅ <b>You Will Pay Back: "+total+" LRD in total.</b><br>Are you agreeing? If yes, fill your information below and send.";document.getElementById('reqAmount').value=want;document.getElementById('reqTotal').value=total;}}
+function syncAmounts(){let want=Number(document.getElementById('reqAmount').value);document.getElementById('wantMoney').value=want;showAgree();}
+function playSuccess(){try{let ctx=new (window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator();let g=ctx.createGain();o.connect(g);g.connect(ctx.destination);o.frequency.value=880;o.type='sine';g.gain.value=0.3;o.start();setTimeout(()=>o.stop(),500);}catch(e){}}
+function readFile(file){return new Promise(res=>{let r=new FileReader();r.onload=e=>res(e.target.result);r.readAsDataURL(file);});}
+async function submitRequest(){
+let name=document.getElementById('fullName').value;let phone=document.getElementById('custPhone').value;let dob=document.getElementById('dob').value;let loc=document.getElementById('location').value;let item=document.getElementById('itemType').value;let value=document.getElementById('itemValue').value;let reqAmount=document.getElementById('reqAmount').value;let reqTotal=document.getElementById('reqTotal').value;
+let selfie=document.getElementById('selfie').files[0];let front=document.getElementById('itemFront').files[0];let back=document.getElementById('itemBack').files[0];let left=document.getElementById('itemLeft').files[0];let right=document.getElementById('itemRight').files[0];let idP=document.getElementById('idPhoto').files[0];
+if(!name||!phone||!dob||!loc||!item||!value||!reqAmount){document.getElementById('formMsg').innerHTML="<b style='color:red;'>❌ FAIL - Please fill all boxes.</b>";return;}
+if(!selfie||!front||!back||!left||!right||!idP){document.getElementById('formMsg').innerHTML="<b style='color:red;'>❌ FAIL - You must upload Selfie + ID + 4 Item Photos: FRONT, BACK, LEFT, RIGHT.</b>";return;}
+if(selfie.name==idP.name && selfie.size==idP.size){document.getElementById('formMsg').innerHTML="<b style='color:red;'>❌ FAIL - ID Photo and Selfie are SAME photo. Put your REAL ID photo.</b>";return;}
+let s=await readFile(selfie);let f=await readFile(front);let b=await readFile(back);let l=await readFile(left);let ri=await readFile(right);let id=await readFile(idP);
+let all=JSON.parse(localStorage.getItem('mbbRequests')||'[]');
+all.push({name:name,phone:phone,dob:dob,loc:loc,item:item,value:value,amount:reqAmount,total:reqTotal,date:new Date().toLocaleString(),selfie:s,front:f,back:b,left:l,right:ri,idPhoto:id});
+localStorage.setItem('mbbRequests',JSON.stringify(all));
+document.getElementById('formMsg').innerHTML="<b style='color:green;'>Sent! Saved on site FIRST.</b>";
+document.getElementById('successBox').style.display="block";
+document.getElementById('successText').innerHTML="Thank you <b>"+name+"</b>!<br>You bring <b>"+item+"</b> worth <b>"+value+" LRD</b>.<br>You take <b>"+reqAmount+" LRD</b> and you will pay back <b>"+reqTotal+" LRD</b> with 12% profit.";
+let msg="🔔 THIS IS FROM YOUR SITE - M.B.B PAWN SHOP %0A%0AHello Sammie, new loan request from site:%0AName: "+encodeURIComponent(name)+"%0APhone: "+encodeURIComponent(phone)+"%0ADOB: "+encodeURIComponent(dob)+"%0ALocation: "+encodeURIComponent(loc)+"%0AItem: "+encodeURIComponent(item)+"%0AItem Value: "+encodeURIComponent(value)+" LRD%0AWants: "+encodeURIComponent(reqAmount)+" LRD%0AWill Pay Back: "+encodeURIComponent(reqTotal)+" LRD (12%)%0A%0APhotos (Selfie, ID, Front, Back, Left, Right) are saved on site Admin. I will send them here too if you ask.";
+document.getElementById('waBtn').href="https://wa.me/231772321110?text="+msg;
+playSuccess();
+window.scrollTo(0,document.body.scrollHeight);
+}
+function openAdmin(){let pass=prompt("Enter Admin Password - Only Owner:");if(pass!="Mbb1234bb"){alert("Wrong Password");return;}let box=document.getElementById('adminBox');box.style.display="block";let all=JSON.parse(localStorage.getItem('mbbRequests')||'[]');let today=new Date().toDateString();let todayCount=all.filter(r=>new Date(r.date).toDateString()==today).length;document.getElementById('adminCount').innerHTML="<b>Total: "+all.length+" | Today: "+todayCount+"</b><br>You see it HERE FIRST on site, then WhatsApp notifies you too. Compare ID vs Selfie. If face does NOT match ID, do NOT give money.";let html="";all.slice().reverse().forEach(r=>{html+="<div style='border:2px solid #ddd;padding:10px;margin-top:10px;border-radius:10px;'><b>"+r.name+"</b> - "+r.phone+"<br>"+r.date+"<br>Item: "+r.item+" ("+r.value+" LRD)<br><b style='color:green;'>Wants: "+r.amount+" LRD | Pay Back: "+r.total+" LRD</b><br>Location: "+r.loc+" | DOB: "+r.dob+"<br><p>SELFIE:</p><img src='"+r.selfie+"' style='width:100%;border-radius:10px;'><p>ID:</p><img src='"+r.idPhoto+"' style='width:100%;border-radius:10px;'><p>FRONT:</p><img src='"+r.front+"' style='width:100%;border-radius:10px;'><p>BACK:</p><img src='"+r.back+"' style='width:100%;border-radius:10px;'><p>LEFT:</p><img src='"+r.left+"' style='width:100%;border-radius:10px;'><p>RIGHT:</p><img src='"+r.right+"' style='width:100%;border-radius:10px;'></div>";});document.getElementById('adminList').innerHTML=html||"No requests yet.";}
+function clearAll(){if(confirm("Delete all?")){localStorage.removeItem('mbbRequests');alert("Cleared");}}
+</script>
+</body>
+</html>
