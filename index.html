@@ -4,6 +4,48 @@
 <title>M.B.B and K.B Pawn Shop - Monrovia</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
+     .left-form .box { background: rgba(255,255,255,0.85) !important; }
+     /* LEFT FORM + RIGHT BIG PHOTO - SIDE BY SIDE */
+.two-col-wrap {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  width: 100%;
+}
+.left-form {
+  width: 48%;
+  flex: none;
+}
+.right-photo {
+  width: 52%;
+  flex: none;
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 420px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.right-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ON PHONE - STACK, FIT PHONE SCREEN */
+@media (max-width: 768px) {
+  .two-col-wrap {
+    flex-direction: column;
+  }
+  .left-form, .right-photo {
+    width: 100%;
+  }
+  .right-photo {
+    min-height: 280px;
+  }
+}
 body{font-family:Arial;margin:0;padding:10px;background-image:url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200');background-size:cover;background-position:center;background-attachment:fixed}
 .header{display:flex;align-items:center;justify-content:space-between;background:#0a1a2f;color:white;padding:10px;border-radius:10px 10px 0 0}
 .header img{width:110px;height:110px;object-fit:cover;border:4px solid #FFD700}
@@ -112,9 +154,11 @@ button{width:100%;padding:15px;background:#0a7a42;color:white;border:none;border
 <input type="number" id="wantMoney" placeholder="Example: 10000" oninput="showAgree()">
 <div id="agreeBox" class="agree"></div>
 </div>
-
+<div class="two-col-wrap">
+<div class="left-form" style="background:rgba(255,255,255,0.85); border-radius:16px; padding:10px;">
 <div class="box">
-<h2>📝 2. Fill Your Information</h2>
+<h2>📝 2. Fill Your Information </h2>
+     
 <label>Full Name:</label>
 <input type="text" id="fullName" placeholder="Your full name">
 <label>Phone Number:</label>
@@ -178,6 +222,15 @@ document.addEventListener('DOMContentLoaded', function() {
 <h2>📜 Rules</h2>
 <p>1. Bring item + ID Card<br>2. 12% profit on money you take<br>3. If you take 10000 LRD, you pay back 11200 LRD<br>4. Pay on time to get your item back</p>
 </div>
+     </div> <!-- end left-form -->
+
+<!-- BIG PHOTO ON RIGHT SIDE -->
+<div class="right-photo">
+  <img src="big-photo.jpg" alt="MBB Pawn Shop">
+</div>
+
+</div> <!-- end two-col-wrap -->
+     </div> <!-- close the box -->
 
 <div class="box" style="text-align:center;">
 <a href="#" onclick="openAdmin()" style="color:#999;font-size:12px;">Admin Login (Only Owner)</a>
