@@ -8,82 +8,322 @@
 
 <style>
 *{box-sizing:border-box}
+
+:root{
+ --green:#073B32;
+ --green2:#08765A;
+ --dark:#172522;
+ --cream:#F2EBDD;
+ --copper:#C77B45;
+ --soft:#DCEBE3;
+ --white:#FFFDF7;
+}
+
 body{
  font-family:Arial,sans-serif;
- margin:0;padding:10px;
- background-image:url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200');
- background-size:cover;background-position:center;background-attachment:fixed
+ margin:0;
+ padding:10px;
+ background-color:var(--dark);
+ background-image:
+ linear-gradient(rgba(7,59,50,.88),rgba(23,37,34,.92)),
+ url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200');
+ background-size:cover;
+ background-position:center;
+ background-attachment:fixed;
+ color:var(--cream);
 }
+
 .header{
- display:flex;align-items:center;justify-content:space-between;
- background:#0a1a2f;color:white;padding:10px;border-radius:10px 10px 0 0
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:10px;
+ background:var(--green);
+ color:white;
+ padding:12px;
+ border:1px solid var(--copper);
+ border-radius:12px 12px 0 0;
 }
-.header img{width:90px;height:90px;object-fit:cover;border:3px solid #FFD700}
+
+.header img{
+ width:90px;
+ height:90px;
+ object-fit:cover;
+ border:3px solid var(--copper);
+}
+
 .header img.left{border-radius:50%}
 .header img.right{border-radius:10px}
-.header h1{margin:0;color:#FFD700;font-size:25px}
+
+.header h1{
+ margin:0;
+ color:#E6B17A;
+ font-size:25px;
+}
+
+.header p{margin:7px 0}
+
+.social-links{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:6px;
+ margin-top:10px;
+}
+
+.social-links a{
+ color:white;
+ padding:7px 10px;
+ border-radius:6px;
+ text-decoration:none;
+ font-size:13px;
+ font-weight:bold;
+}
+
 .yellowbar{
- background:#FFD700;text-align:center;padding:10px;
- border-radius:0 0 10px 10px;font-weight:bold
+ background:var(--copper);
+ text-align:center;
+ padding:12px;
+ border-radius:0 0 10px 10px;
+ font-weight:bold;
 }
-.yellowbar a{color:black;text-decoration:none;margin:0 6px}
+
+.yellowbar a{
+ color:var(--dark);
+ text-decoration:none;
+ margin:5px 7px;
+ display:inline-block;
+}
+
+.yellowbar a:hover{text-decoration:underline}
+
 .hero{
- background-image:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200');
- background-size:cover;background-position:center;
- border-radius:15px;margin-top:15px;padding:40px 20px;
- text-align:center;color:white;text-shadow:2px 2px 5px black
+ background-image:
+ linear-gradient(rgba(0,0,0,.48),rgba(0,0,0,.65)),
+ url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200');
+ background-size:cover;
+ background-position:center;
+ border:2px solid var(--copper);
+ border-radius:15px;
+ margin-top:15px;
+ padding:40px 20px;
+ text-align:center;
+ color:white;
+ text-shadow:2px 2px 5px black;
+ box-shadow:0 8px 25px rgba(0,0,0,.35);
 }
+
+.hero-step{
+ padding:15px;
+ border-radius:10px;
+ flex:1;
+ min-width:120px;
+}
+
+.step-one{background:rgba(0,0,0,.7)}
+.step-two{background:rgba(8,118,90,.92)}
+.step-three{
+ background:rgba(199,123,69,.96);
+ color:#172522;
+ text-shadow:none;
+}
+
 .box{
- background:rgba(255,255,255,.96);padding:20px;
- border-radius:15px;margin-top:15px;box-shadow:0 2px 10px #ccc
+ background:var(--cream);
+ color:#24352F;
+ padding:20px;
+ border:1px solid var(--copper);
+ border-radius:15px;
+ margin-top:15px;
+ box-shadow:0 6px 18px rgba(0,0,0,.25);
 }
-label{display:block;margin-top:15px;font-weight:bold}
-input,select{
- width:100%;padding:12px;margin-top:5px;
- border:2px solid #ddd;border-radius:10px;font-size:16px
+
+.box h2,.box h3{color:#075B49}
+
+label{
+ display:block;
+ margin-top:15px;
+ font-weight:bold;
+ color:#17483C;
 }
+
+input:not([type="checkbox"]):not([type="file"]),select{
+ width:100%;
+ padding:12px;
+ margin-top:5px;
+ background:var(--white);
+ color:var(--dark);
+ border:2px solid #A8BDB0;
+ border-radius:10px;
+ font-size:16px;
+}
+
+input:focus,select:focus{
+ outline:none;
+ border-color:var(--copper);
+ box-shadow:0 0 5px rgba(199,123,69,.4);
+}
+
+input[type="file"]{
+ display:block;
+ width:100%;
+ padding:10px;
+ margin-top:5px;
+ background:#FFFDF7;
+ border:1px solid #A8BDB0;
+ border-radius:8px;
+ color:var(--dark);
+}
+
+input[type="checkbox"]{
+ accent-color:var(--green2);
+}
+
 button{
- width:100%;padding:15px;background:#0a7a42;color:white;
- border:none;border-radius:10px;font-size:18px;
- font-weight:bold;margin-top:20px;cursor:pointer
+ width:100%;
+ padding:15px;
+ background:var(--green2);
+ color:white;
+ border:1px solid var(--copper);
+ border-radius:10px;
+ font-size:18px;
+ font-weight:bold;
+ margin-top:20px;
+ cursor:pointer;
 }
+
+button:hover{background:#064C3C}
 button:disabled{opacity:.6;cursor:wait}
+
 .agree{
- background:#fff3cd;border:2px solid orange;padding:15px;
- border-radius:10px;margin-top:15px;font-size:16px;
- line-height:1.6;display:none
+ background:#FFF0D9;
+ color:#53371E;
+ border:2px solid var(--copper);
+ padding:15px;
+ border-radius:10px;
+ margin-top:15px;
+ font-size:16px;
+ line-height:1.6;
+ display:none;
 }
+
 .success{
- background:#e8f8ef;border:3px solid green;padding:20px;
- border-radius:15px;margin-top:20px;text-align:center;display:none
+ background:var(--soft);
+ color:#17483C;
+ border:3px solid var(--green2);
+ padding:20px;
+ border-radius:15px;
+ margin-top:20px;
+ text-align:center;
+ display:none;
 }
-.success h2{color:green;font-size:26px;margin:0}
-.phone{font-size:22px;font-weight:bold;color:#0a7a42}
-.note{background:#e8f8ef;padding:12px;border-radius:10px;margin-top:10px}
-.items,.team{display:flex;gap:10px;flex-wrap:wrap;text-align:center}
+
+.success h2{
+ color:var(--green2);
+ font-size:26px;
+ margin:0;
+}
+
+.phone{
+ font-size:22px;
+ font-weight:bold;
+ color:var(--green2);
+}
+
+.note{
+ background:var(--soft);
+ color:#17483C;
+ padding:12px;
+ border-radius:10px;
+ margin-top:10px;
+}
+
+.items,.team{
+ display:flex;
+ gap:10px;
+ flex-wrap:wrap;
+ text-align:center;
+}
+
 .items div,.team div{
- flex:1;min-width:120px;background:#f9f9f9;padding:10px;border-radius:10px
+ flex:1;
+ min-width:120px;
+ background:#E1EADF;
+ color:#24352F;
+ border:1px solid #B9CDBF;
+ padding:10px;
+ border-radius:10px;
 }
-.items img{width:100%;height:100px;object-fit:cover;border-radius:8px}
+
+.items img{
+ width:100%;
+ height:100px;
+ object-fit:cover;
+ border-radius:8px;
+}
+
 .team img{
- width:100%;height:130px;object-fit:cover;
- border-radius:10px;border:3px solid #FFD700
+ width:100%;
+ height:130px;
+ object-fit:cover;
+ border-radius:10px;
+ border:3px solid var(--copper);
 }
-.two-col-wrap{display:flex;gap:20px;align-items:stretch;width:100%}
-.left-form{width:48%;flex:none}
+
+.two-col-wrap{
+ display:flex;
+ gap:20px;
+ align-items:stretch;
+ width:100%;
+}
+
+.left-form{
+ width:48%;
+ flex:none;
+}
+
 .right-photo{
- width:52%;flex:none;border-radius:16px;overflow:hidden;
- min-height:420px;background:#eee;display:flex;
- align-items:center;justify-content:center
+ width:52%;
+ flex:none;
+ border-radius:16px;
+ overflow:hidden;
+ min-height:420px;
+ background:var(--green);
+ border:2px solid var(--copper);
+ display:flex;
+ align-items:center;
+ justify-content:center;
 }
-.right-photo img{width:100%;height:100%;object-fit:cover}
+
+.right-photo img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+}
+
 .small{font-size:13px}
+
+.contact-link{
+ display:inline-block;
+ background:#25D366;
+ color:white;
+ padding:12px 20px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+}
+
 @media(max-width:768px){
+ body{padding:6px}
  .two-col-wrap{flex-direction:column}
  .left-form,.right-photo{width:100%}
  .right-photo{min-height:280px}
  .header img{width:60px;height:60px}
  .header h1{font-size:18px}
+ .header p{font-size:12px}
+ .hero{padding:25px 12px}
+ .hero h2{font-size:23px!important}
+ .box{padding:15px}
 }
 </style>
 </head>
@@ -92,17 +332,20 @@ button:disabled{opacity:.6;cursor:wait}
 
 <div class="header">
  <img src="owner.jpg" class="left" alt="Owner">
+
  <div style="text-align:center;flex:1;padding:0 8px">
   <h1>M.B.B and K.B PAWN SHOP</h1>
   <p>Monrovia, Liberia | Fast cash in 10 minutes</p>
   <p>Call 0772321110 | Open Mon - Sat 8am - 6pm</p>
-  <div style="margin-top:8px">
-   <a href="https://wa.me/231772321110" style="background:#25D366;color:white;padding:6px;border-radius:5px;text-decoration:none">WhatsApp</a>
-   <span style="background:#1877F2;color:white;padding:6px;border-radius:5px">Facebook</span>
-   <span style="background:#FF0000;color:white;padding:6px;border-radius:5px">YouTube</span>
-   <span style="background:black;color:white;padding:6px;border-radius:5px">TikTok</span>
+
+  <div class="social-links">
+   <a href="https://wa.me/231772321110" style="background:#25D366">WhatsApp</a>
+   <a href="#" style="background:#1877F2">Facebook</a>
+   <a href="#" style="background:#FF0000">YouTube</a>
+   <a href="#" style="background:black">TikTok</a>
   </div>
  </div>
+
  <img src="logo.jpg" class="right" alt="Logo">
 </div>
 
@@ -116,25 +359,33 @@ button:disabled{opacity:.6;cursor:wait}
 
 <div class="hero">
  <h2 style="font-size:30px;margin:0">🤝 YOU GIVE PHONE - WE GIVE CASH!</h2>
+
  <p style="font-size:18px;font-weight:bold">
  You bring an item, we give you money.<br>
  Pay back + 12% and collect your item.
  </p>
+
  <div style="display:flex;justify-content:center;gap:10px;margin-top:15px;flex-wrap:wrap">
-  <div style="background:rgba(0,0,0,.7);padding:15px;border-radius:10px;flex:1;min-width:120px">
-   📱<br><b>1. Bring Your Item</b><br>Phone, TV, Generator, Ice Box
+  <div class="hero-step step-one">
+   📱<br><b>1. Bring Your Item</b><br>
+   Phone, TV, Generator, Ice Box
   </div>
-  <div style="background:rgba(10,122,66,.9);padding:15px;border-radius:10px;flex:1;min-width:120px">
-   💰<br><b>2. We Give Cash</b><br>50% or 60% of value
+
+  <div class="hero-step step-two">
+   💰<br><b>2. We Give Cash</b><br>
+   50% or 60% of value
   </div>
-  <div style="background:rgba(255,215,0,.95);color:black;padding:15px;border-radius:10px;flex:1;min-width:120px;text-shadow:none">
-   ✅<br><b>3. Pay Back</b><br>10,000 = 11,200 LRD
+
+  <div class="hero-step step-three">
+   ✅<br><b>3. Pay Back</b><br>
+   10,000 = 11,200 LRD
   </div>
  </div>
 </div>
 
 <div id="about" class="box">
  <h2>🏢 About The Business</h2>
+
  <p>
  <b>M.B.B and K.B Pawn Shop</b> was founded in Monrovia, Liberia
  by Matthew B. Barwu and his sister Kormla Barwu, to help ordinary
@@ -163,12 +414,15 @@ button:disabled{opacity:.6;cursor:wait}
  </p>
 
  <h3>👥 Founders & Managers</h3>
+
  <div class="team">
   <div>
    <img src="founder.jpg" alt="Founder">
-   <b>Founder / CEO</b><br>Matthew B. Barwu<br>
+   <b>Founder / CEO</b><br>
+   Matthew B. Barwu<br>
    Founder of M.B.B and K.B Pawn Shop
   </div>
+
   <div>
    <img src="owner.jpg" alt="Manager">
    <b>Manager</b><br>
@@ -176,23 +430,39 @@ button:disabled{opacity:.6;cursor:wait}
    Grass Field Community<br>
    Handles daily cash and items
   </div>
+
   <div>
    <img src="manager.jpg" alt="Assistant Manager">
    <b>Assistant Manager</b><br>
    Handles customers and records
   </div>
  </div>
+
  <p class="small">You can bring valuable items for inspection.</p>
 </div>
 
 <div id="items" class="box">
  <h2>Items We Accept</h2>
+
  <div class="items">
-  <div><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Phone">Phones</div>
-  <div><img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400" alt="TV">TVs</div>
-  <div><img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400" alt="Fridge">Fridges / Ice Box</div>
-  <div><img src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=400" alt="Generator">Generators</div>
+  <div>
+   <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Phone">
+   Phones
+  </div>
+  <div>
+   <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400" alt="TV">
+   TVs
+  </div>
+  <div>
+   <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400" alt="Fridge">
+   Fridges / Ice Box
+  </div>
+  <div>
+   <img src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=400" alt="Generator">
+   Generators
+  </div>
  </div>
+
  <p>We also accept laptops, freezers, watches and more.</p>
 </div>
 
@@ -262,7 +532,7 @@ button:disabled{opacity:.6;cursor:wait}
   <label>🪪 Photo Of Your ID Card:</label>
   <input type="file" id="idPhoto" accept="image/*" capture="environment">
 
-  <p style="font-size:13px;color:red">
+  <p style="font-size:13px;color:#A52A2A">
    Your selfie and ID card must be separate, real photos.
   </p>
 
@@ -278,18 +548,23 @@ button:disabled{opacity:.6;cursor:wait}
   <div id="successBox" class="success">
    <h2>✅ APPLICATION SENT</h2>
    <p id="successText"></p>
+
    <p>
     📞 <b>Call us:</b><br>
     <span class="phone">0772321110 or 0761413871</span>
    </p>
+
    <p>
     📍 St. Michael Junction, Japen Freeway,
     Grass Field Community, Montserrado County, Liberia.
    </p>
+
    <a id="waBtn" href="#" target="_blank"
+      rel="noopener"
       style="display:block;background:#25D366;color:white;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px">
     💬 Notify Us On WhatsApp
    </a>
+
    <p class="small">
     Please press the WhatsApp button and then press Send in WhatsApp.
    </p>
@@ -304,6 +579,7 @@ button:disabled{opacity:.6;cursor:wait}
    3. For example, 10,000 LRD + 12% = 11,200 LRD.<br>
    4. Pay on the agreed date to collect your item.
   </p>
+
   <p class="small">
    All charges, late-payment terms and item-sale rules must be stated
    in a written agreement and reviewed for compliance with Liberian law.
@@ -322,14 +598,15 @@ button:disabled{opacity:.6;cursor:wait}
  <p>0772321110 | 0761413871</p>
  <p>matthewbbarwu@gmail.com</p>
  <p>St. Michael Junction, Japen Freeway, Grass Field Community, Liberia.</p>
+
  <a href="https://wa.me/231772321110"
-    style="display:inline-block;background:#25D366;color:white;padding:12px 20px;border-radius:8px;text-decoration:none">
+    class="contact-link">
   Contact Us On WhatsApp
  </a>
 </div>
 
 <script>
-/* YOUR GOOGLE APPS SCRIPT CONNECTION */
+/* GOOGLE APPS SCRIPT CONNECTION */
 const GOOGLE_SCRIPT_URL =
 "https://script.google.com/macros/s/AKfycbxM4zOCtFQ4qy7k_eDfBscfyyVemjspNgEEBEqMs--7mDe4oTwUSINvkmXuuULGWqhC/exec";
 
@@ -378,11 +655,15 @@ function showAgree(){
  document.getElementById("reqAmount").value = want;
  document.getElementById("reqTotal").value = total.toFixed(2);
  document.getElementById("formItem").value = item;
- document.getElementById("formValue").value = value;
+
+ if(value > 0){
+  document.getElementById("formValue").value = value;
+ }
 }
 
 function syncAmounts(){
  const amount = Number(document.getElementById("reqAmount").value);
+
  document.getElementById("wantMoney").value = amount;
  document.getElementById("reqTotal").value =
   amount > 0 ? (amount * 1.12).toFixed(2) : "";
@@ -394,10 +675,11 @@ function readFile(file){
   reader.onload = e => resolve(e.target.result);
   reader.onerror = () => reject(new Error("Could not read an image."));
   reader.readAsDataURL(file);
- });
 }
 
 /* Reduce image size before upload */
+}
+
 async function preparePhoto(file){
  const dataUrl = await readFile(file);
 
@@ -434,10 +716,13 @@ async function submitRequest(){
  const phone = document.getElementById("custPhone").value.trim();
  const dob = document.getElementById("dob").value;
  const location = document.getElementById("location").value.trim();
+
  const item = document.getElementById("formItem").value.trim() ||
               document.getElementById("itemType").value.trim();
+
  const value = document.getElementById("formValue").value ||
                document.getElementById("itemValue").value;
+
  const amount = document.getElementById("reqAmount").value;
  const total = document.getElementById("reqTotal").value;
 
@@ -467,12 +752,15 @@ async function submitRequest(){
  }
 
  const files = {};
+
  for(const key in fileInputs){
   const input = document.getElementById(fileInputs[key]);
+
   if(!input.files || !input.files[0]){
    msg.innerHTML = "<b style='color:red'>Please upload all six required photos.</b>";
    return;
   }
+
   files[key] = input.files[0];
  }
 
@@ -508,10 +796,10 @@ async function submitRequest(){
 
   /*
    * Google Apps Script receives the JSON.
-   * no-cors means the browser cannot read Google's reply.
-   * A completed fetch does not independently confirm that
-   * the application was stored successfully.
+   * no-cors prevents the browser from reading Google's reply.
+   * Check Google Sheets and Drive to confirm storage.
    */
+
   await fetch(GOOGLE_SCRIPT_URL,{
    method:"POST",
    mode:"no-cors",
@@ -522,13 +810,12 @@ async function submitRequest(){
   });
 
   msg.innerHTML =
-   "<b style='color:#0a7a42'>Your application has been sent for processing.</b>" +
+   "<b style='color:#08765A'>Your application has been sent for processing.</b>" +
    "<br>Please notify the shop using WhatsApp.";
 
-  document.getElementById("successText").innerHTML =
-   "Thank you, " + escapeText(name) +
-   ". Your application has been submitted. " +
-   "Please contact the shop to confirm that it has been received.";
+  document.getElementById("successText").textContent =
+   "Thank you, " + name +
+   ". Your application has been submitted. Please contact the shop to confirm receipt.";
 
   const whatsappMessage =
    "Hello M.B.B and K.B Pawn Shop. I have submitted an application on your website." +
@@ -553,125 +840,7 @@ async function submitRequest(){
   btn.textContent = "Send Application";
  }
 }
-
-function escapeText(value){
- const div = document.createElement("div");
- div.textContent = value;
- return div.innerHTML;
-}
- 
-/* ===== MBB PAWN SHOP PREMIUM COLOUR THEME ===== */
-
-body {
-  background-color: #172522;
-  background-image:
-    linear-gradient(rgba(7,59,50,0.88), rgba(23,37,34,0.92)),
-    url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200');
-  color: #F2EBDD;
-}
-
-.header {
-  background: #073B32;
-  border: 1px solid #C77B45;
-}
-
-.header h1 {
-  color: #E6B17A;
-}
-
-.header img {
-  border-color: #C77B45;
-}
-
-.yellowbar {
-  background: #C77B45;
-  color: #172522;
-}
-
-.yellowbar a {
-  color: #172522;
-  font-weight: bold;
-}
-
-.hero {
-  border: 2px solid #C77B45;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
-}
-
-.box {
-  background: #F2EBDD;
-  color: #24352F;
-  border: 1px solid #C77B45;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
-}
-
-.box h2, .box h3 {
-  color: #075B49;
-}
-
-label {
-  color: #17483C;
-}
-
-input, select {
-  background: #FFFDF7;
-  color: #172522;
-  border: 2px solid #A8BDB0;
-}
-
-input:focus, select:focus {
-  outline: none;
-  border-color: #C77B45;
-  box-shadow: 0 0 5px rgba(199,123,69,0.4);
-}
-
-button {
-  background: #08765A;
-  color: white;
-  border: 1px solid #C77B45;
-}
-
-button:hover {
-  background: #064C3C;
-}
-
-.items div, .team div {
-  background: #E1EADF;
-  color: #24352F;
-  border: 1px solid #B9CDBF;
-}
-
-.items img, .team img {
-  border-color: #C77B45;
-}
-
-.note {
-  background: #DCEBE3;
-  color: #17483C;
-}
-
-.agree {
-  background: #FFF0D9;
-  color: #53371E;
-  border-color: #C77B45;
-}
-
-.success {
-  background: #DCEBE3;
-  color: #17483C;
-  border-color: #08765A;
-}
-
-.phone {
-  color: #08765A;
-}
-
-#adminBox {
-  color: #24352F;
-}
-
 </script>
 
 </body>
 </html>
-
