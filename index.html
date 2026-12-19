@@ -675,6 +675,8 @@ function readFile(file){
   reader.onload = e => resolve(e.target.result);
   reader.onerror = () => reject(new Error("Could not read an image."));
   reader.readAsDataURL(file);
+ });
+}
 }
 
 /* Reduce image size before upload */
@@ -839,6 +841,23 @@ async function submitRequest(){
   btn.disabled = false;
   btn.textContent = "Send Application";
  }
+}
+ body{
+ background: #172522 !important;
+ color: #F2EBDD !important;
+}
+
+.box{
+ background: #F2EBDD !important;
+ color: #24352F !important;
+}
+
+.header{
+ background: #073B32 !important;
+}
+
+.yellowbar{
+ background: #C77B45 !important;
 }
 </script>
 
