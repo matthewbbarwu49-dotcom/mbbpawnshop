@@ -22,66 +22,78 @@
 body{
  font-family:Arial,sans-serif;
  margin:0;
- padding:10px;
+ padding:16px;
  background:
- linear-gradient(rgba(7,59,50,.78),rgba(10,25,22,.85)),
+ linear-gradient(rgba(15,27,24,.76),rgba(15,27,24,.84)),
  url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200')
  center/cover fixed;
- color:#FFFDF7;
-}
+ color:var(--cream);
+ line-height:1.55;
 }
 
+/* Keep the website centered and properly sized */
+.header,.yellowbar,.hero,.box,.two-col-wrap{
+ width:100%;
+ max-width:1120px;
+ margin-left:auto;
+ margin-right:auto;
+}
+
+/* HEADER */
 .header{
  display:flex;
  align-items:center;
  justify-content:space-between;
- gap:10px;
+ gap:16px;
  background:var(--green);
  color:white;
- padding:12px;
+ padding:14px 20px;
  border:1px solid var(--copper);
- border-radius:12px 12px 0 0;
+ border-radius:14px 14px 0 0;
 }
 
 .header img{
- width:90px;
- height:90px;
+ width:82px;
+ height:82px;
+ flex:0 0 82px;
  object-fit:cover;
  border:3px solid var(--copper);
 }
 
 .header img.left{border-radius:50%}
-.header img.right{border-radius:10px}
+.header img.right{border-radius:12px}
 
 .header h1{
  margin:0;
  color:#E6B17A;
  font-size:25px;
+ line-height:1.25;
 }
 
-.header p{margin:7px 0}
+.header p{margin:5px 0}
 
 .social-links{
  display:flex;
  flex-wrap:wrap;
  justify-content:center;
- gap:6px;
- margin-top:10px;
+ gap:7px;
+ margin-top:9px;
 }
 
 .social-links a{
  color:white;
- padding:7px 10px;
+ padding:6px 10px;
  border-radius:6px;
  text-decoration:none;
- font-size:13px;
+ font-size:12px;
  font-weight:bold;
 }
 
+/* NAVIGATION */
 .yellowbar{
  background:var(--copper);
  text-align:center;
- padding:12px;
+ padding:10px;
  border-radius:0 0 10px 10px;
  font-weight:bold;
 }
@@ -89,12 +101,14 @@ body{
 .yellowbar a{
  color:var(--dark);
  text-decoration:none;
- margin:5px 7px;
+ margin:4px 7px;
  display:inline-block;
+ font-size:14px;
 }
 
 .yellowbar a:hover{text-decoration:underline}
 
+/* HERO */
 .hero{
  background-image:
  linear-gradient(rgba(0,0,0,.48),rgba(0,0,0,.65)),
@@ -104,62 +118,67 @@ body{
  border:2px solid var(--copper);
  border-radius:15px;
  margin-top:15px;
- padding:40px 20px;
+ padding:30px 18px;
  text-align:center;
  color:white;
  text-shadow:2px 2px 5px black;
  box-shadow:0 8px 25px rgba(0,0,0,.35);
 }
 
+.hero h2{
+ font-size:28px;
+ margin:0;
+}
+
 .hero-step{
- padding:15px;
+ padding:12px;
  border-radius:10px;
  flex:1;
- min-width:120px;
+ min-width:145px;
+ font-size:14px;
 }
 
 .step-one{background:rgba(0,0,0,.7)}
 .step-two{background:rgba(8,118,90,.92)}
+
 .step-three{
  background:rgba(199,123,69,.96);
  color:#172522;
  text-shadow:none;
 }
 
+/* CONTENT CARDS */
 .box{
- background:rgba(7,59,50,.88);
- color:#FFFDF7;
+ background:rgba(242,235,221,.97);
+ color:#24352F;
  padding:20px;
- border:1px solid #C77B45;
- border-radius:15px;
+ border:1px solid var(--copper);
+ border-radius:14px;
  margin-top:15px;
- box-shadow:0 6px 18px rgba(0,0,0,.25);
- backdrop-filter:blur(8px);
-}
-
-.box h2,.box h3{
- color:#E6B17A;
-}
+ box-shadow:0 6px 18px rgba(0,0,0,.22);
 }
 
 .box h2,.box h3{color:#075B49}
 
+.box p{margin-top:8px}
+
+/* FORM */
 label{
  display:block;
- margin-top:15px;
+ margin-top:13px;
  font-weight:bold;
  color:#17483C;
 }
 
 input:not([type="checkbox"]):not([type="file"]),select{
  width:100%;
- padding:12px;
+ padding:11px;
  margin-top:5px;
  background:var(--white);
  color:var(--dark);
  border:2px solid #A8BDB0;
- border-radius:10px;
- font-size:16px;
+ border-radius:9px;
+ font-size:15px;
 }
 
 input:focus,select:focus{
@@ -171,7 +190,7 @@ input:focus,select:focus{
 input[type="file"]{
  display:block;
  width:100%;
- padding:10px;
+ padding:9px;
  margin-top:5px;
  background:#FFFDF7;
  border:1px solid #A8BDB0;
@@ -185,14 +204,14 @@ input[type="checkbox"]{
 
 button{
  width:100%;
- padding:15px;
+ padding:13px;
  background:var(--green2);
  color:white;
  border:1px solid var(--copper);
- border-radius:10px;
- font-size:18px;
+ border-radius:9px;
+ font-size:17px;
  font-weight:bold;
- margin-top:20px;
+ margin-top:18px;
  cursor:pointer;
 }
 
@@ -203,10 +222,10 @@ button:disabled{opacity:.6;cursor:wait}
  background:#FFF0D9;
  color:#53371E;
  border:2px solid var(--copper);
- padding:15px;
+ padding:13px;
  border-radius:10px;
- margin-top:15px;
- font-size:16px;
+ margin-top:14px;
+ font-size:15px;
  line-height:1.6;
  display:none;
 }
@@ -215,21 +234,21 @@ button:disabled{opacity:.6;cursor:wait}
  background:var(--soft);
  color:#17483C;
  border:3px solid var(--green2);
- padding:20px;
- border-radius:15px;
- margin-top:20px;
+ padding:18px;
+ border-radius:13px;
+ margin-top:18px;
  text-align:center;
  display:none;
 }
 
 .success h2{
  color:var(--green2);
- font-size:26px;
+ font-size:24px;
  margin:0;
 }
 
 .phone{
- font-size:22px;
+ font-size:20px;
  font-weight:bold;
  color:var(--green2);
 }
@@ -237,113 +256,179 @@ button:disabled{opacity:.6;cursor:wait}
 .note{
  background:var(--soft);
  color:#17483C;
- padding:12px;
- border-radius:10px;
+ padding:11px;
+ border-radius:9px;
  margin-top:10px;
 }
 
-.items,.team{
- display:flex;
- gap:10px;
- flex-wrap:wrap;
+.small{font-size:13px}
+
+/* ITEMS */
+.items{
+ display:grid;
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:12px;
  text-align:center;
 }
 
 .items div{
- flex:1;
- min-width:120px;
- background:rgba(255,255,255,.10);
- color:#FFFDF7;
- border:1px solid rgba(199,123,69,.7);
+ background:#E1EADF;
+ color:#24352F;
+ border:1px solid #B9CDBF;
  padding:10px;
- border-radius:10px;
-}
-
-.team div{
- flex:1;
- min-width:180px;
- background:rgba(255,255,255,.10);
- color:#FFFDF7;
- border:1px solid var(--copper);
- padding:18px;
- border-radius:16px;
- text-align:center;
-}
-}
+ border-radius:11px;
+ font-weight:bold;
 }
 
 .items img{
  width:100%;
- height:100px;
+ height:115px;
  object-fit:cover;
  border-radius:8px;
+ display:block;
+ margin-bottom:8px;
+}
+
+/* FOUNDERS AND MANAGERS */
+.team{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:14px;
+ text-align:center;
+}
+
+.team div{
+ background:#E5E9DE;
+ color:#24352F;
+ border:1px solid var(--copper);
+ padding:16px 12px;
+ border-radius:13px;
+ font-size:14px;
 }
 
 .team img{
- width:130px;
- height:130px;
+ width:115px;
+ height:115px;
  object-fit:cover;
  border-radius:50%;
  border:3px solid var(--copper);
  display:block;
  margin:0 auto 12px;
 }
-}
 
+/* APPLICATION AND PHOTO LAYOUT */
 .two-col-wrap{
  display:flex;
- gap:20px;
+ gap:16px;
  align-items:stretch;
- width:100%;
 }
 
 .left-form{
- width:48%;
+ width:52%;
  flex:none;
 }
 
 .right-photo{
- width:52%;
+ width:48%;
  flex:none;
- border-radius:16px;
+ border-radius:14px;
  overflow:hidden;
- min-height:420px;
+ min-height:360px;
  background:var(--green);
  border:2px solid var(--copper);
  display:flex;
  align-items:center;
  justify-content:center;
+ margin-top:15px;
 }
 
 .right-photo img{
  width:100%;
  height:100%;
+ min-height:360px;
  object-fit:cover;
 }
-
-.small{font-size:13px}
 
 .contact-link{
  display:inline-block;
  background:#25D366;
  color:white;
- padding:12px 20px;
+ padding:11px 18px;
  border-radius:8px;
  text-decoration:none;
  font-weight:bold;
 }
 
+/* TABLET AND MOBILE */
 @media(max-width:768px){
- body{padding:6px}
- .two-col-wrap{flex-direction:column}
- .left-form,.right-photo{width:100%}
- .right-photo{min-height:280px}
- .header img{width:60px;height:60px}
- .header h1{font-size:18px}
- .header p{font-size:12px}
- .hero{padding:25px 12px}
- .hero h2{font-size:23px!important}
+ body{padding:7px}
+
+ .header{
+  gap:7px;
+  padding:10px 7px;
+ }
+
+ .header img{
+  width:58px;
+  height:58px;
+  flex-basis:58px;
+ }
+
+ .header h1{font-size:17px}
+ .header p{font-size:11px}
+
+ .social-links{gap:4px}
+
+ .social-links a{
+  font-size:10px;
+  padding:5px 7px;
+ }
+
+ .yellowbar{padding:8px 5px}
+ .yellowbar a{font-size:12px;margin:4px}
+
+ .hero{padding:24px 12px}
+ .hero h2{font-size:22px}
+
  .box{padding:15px}
+
+ .items{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+ }
+
+ .items img{height:105px}
+
+ .team{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+ }
+
+ .team img{
+  width:100px;
+  height:100px;
+ }
+
+ .two-col-wrap{flex-direction:column}
+
+ .left-form,.right-photo{width:100%}
+
+ .right-photo{min-height:260px}
+ .right-photo img{min-height:260px}
+}
+
+@media(max-width:420px){
+ .header img{
+  width:48px;
+  height:48px;
+  flex-basis:48px;
+ }
+
+ .header h1{font-size:14px}
+ .header p{font-size:10px}
+
+ .team{grid-template-columns:1fr 1fr}
+ .team div{padding:12px 7px;font-size:12px}
+
+ .hero-step{min-width:100%}
 }
 </style>
 </head>
@@ -353,7 +438,7 @@ button:disabled{opacity:.6;cursor:wait}
 <div class="header">
  <img src="owner.jpg" class="left" alt="Owner">
 
- <div style="text-align:center;flex:1;padding:0 8px">
+ <div style="text-align:center;flex:1;padding:0 5px">
   <h1>M.B.B and K.B PAWN SHOP</h1>
   <p>Monrovia, Liberia | Fast cash in 10 minutes</p>
   <p>Call 0772321110 | Open Mon - Sat 8am - 6pm</p>
@@ -378,9 +463,9 @@ button:disabled{opacity:.6;cursor:wait}
 </div>
 
 <div class="hero">
- <h2 style="font-size:30px;margin:0">🤝 YOU GIVE PHONE - WE GIVE CASH!</h2>
+ <h2>🤝 YOU GIVE PHONE - WE GIVE CASH!</h2>
 
- <p style="font-size:18px;font-weight:bold">
+ <p style="font-size:17px;font-weight:bold">
  You bring an item, we give you money.<br>
  Pay back + 12% and collect your item.
  </p>
@@ -619,8 +704,7 @@ button:disabled{opacity:.6;cursor:wait}
  <p>matthewbbarwu@gmail.com</p>
  <p>St. Michael Junction, Japen Freeway, Grass Field Community, Liberia.</p>
 
- <a href="https://wa.me/231772321110"
-    class="contact-link">
+ <a href="https://wa.me/231772321110" class="contact-link">
   Contact Us On WhatsApp
  </a>
 </div>
@@ -697,11 +781,8 @@ function readFile(file){
   reader.readAsDataURL(file);
  });
 }
-}
 
 /* Reduce image size before upload */
-}
-
 async function preparePhoto(file){
  const dataUrl = await readFile(file);
 
@@ -816,12 +897,6 @@ async function submitRequest(){
    photos:photos
   };
 
-  /*
-   * Google Apps Script receives the JSON.
-   * no-cors prevents the browser from reading Google's reply.
-   * Check Google Sheets and Drive to confirm storage.
-   */
-
   await fetch(GOOGLE_SCRIPT_URL,{
    method:"POST",
    mode:"no-cors",
@@ -861,23 +936,6 @@ async function submitRequest(){
   btn.disabled = false;
   btn.textContent = "Send Application";
  }
-}
- body{
- background: #172522 !important;
- color: #F2EBDD !important;
-}
-
-.box{
- background: #F2EBDD !important;
- color: #24352F !important;
-}
-
-.header{
- background: #073B32 !important;
-}
-
-.yellowbar{
- background: #C77B45 !important;
 }
 </script>
 
