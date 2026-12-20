@@ -249,7 +249,7 @@ button:disabled{opacity:.6;cursor:wait}
  text-align:center;
 }
 
-.items div,.team div{
+.items div{
  flex:1;
  min-width:120px;
  background:rgba(255,255,255,.10);
@@ -257,6 +257,18 @@ button:disabled{opacity:.6;cursor:wait}
  border:1px solid rgba(199,123,69,.7);
  padding:10px;
  border-radius:10px;
+}
+
+.team div{
+ flex:1;
+ min-width:180px;
+ background:rgba(255,255,255,.10);
+ color:#FFFDF7;
+ border:1px solid var(--copper);
+ padding:18px;
+ border-radius:16px;
+ text-align:center;
+}
 }
 }
 
@@ -268,11 +280,14 @@ button:disabled{opacity:.6;cursor:wait}
 }
 
 .team img{
- width:100%;
+ width:130px;
  height:130px;
  object-fit:cover;
- border-radius:10px;
+ border-radius:50%;
  border:3px solid var(--copper);
+ display:block;
+ margin:0 auto 12px;
+}
 }
 
 .two-col-wrap{
