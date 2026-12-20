@@ -10,28 +10,30 @@
 *{box-sizing:border-box}
 
 :root{
- --green:#073B32;
- --green2:#08765A;
- --dark:#172522;
+ --black:#080A09;
+ --black2:#111614;
+ --green:#08765A;
+ --green2:#075B49;
+ --copper:#D49A62;
  --cream:#F2EBDD;
- --copper:#C77B45;
- --soft:#DCEBE3;
  --white:#FFFDF7;
+ --soft:#E5EDE7;
 }
+
+html{scroll-behavior:smooth}
 
 body{
  font-family:Arial,sans-serif;
  margin:0;
  padding:16px;
  background:
- linear-gradient(rgba(15,27,24,.76),rgba(15,27,24,.84)),
+ linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.92)),
  url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200')
  center/cover fixed;
  color:var(--cream);
  line-height:1.55;
 }
 
-/* Keep the website centered and properly sized */
 .header,.yellowbar,.hero,.box,.two-col-wrap{
  width:100%;
  max-width:1120px;
@@ -45,11 +47,12 @@ body{
  align-items:center;
  justify-content:space-between;
  gap:16px;
- background:var(--green);
+ background:#090C0B;
  color:white;
  padding:14px 20px;
  border:1px solid var(--copper);
  border-radius:14px 14px 0 0;
+ box-shadow:0 5px 20px rgba(0,0,0,.4);
 }
 
 .header img{
@@ -65,12 +68,12 @@ body{
 
 .header h1{
  margin:0;
- color:#E6B17A;
+ color:var(--copper);
  font-size:25px;
  line-height:1.25;
 }
 
-.header p{margin:5px 0}
+.header p{margin:5px 0;color:#eee}
 
 .social-links{
  display:flex;
@@ -87,47 +90,53 @@ body{
  text-decoration:none;
  font-size:12px;
  font-weight:bold;
+ transition:.2s;
 }
+
+.social-links a:hover{opacity:.8;transform:translateY(-2px)}
 
 /* NAVIGATION */
 .yellowbar{
- background:var(--copper);
+ background:#171C19;
  text-align:center;
  padding:10px;
+ border:1px solid var(--copper);
+ border-top:0;
  border-radius:0 0 10px 10px;
  font-weight:bold;
 }
 
 .yellowbar a{
- color:var(--dark);
+ color:var(--copper);
  text-decoration:none;
  margin:4px 7px;
  display:inline-block;
  font-size:14px;
 }
 
-.yellowbar a:hover{text-decoration:underline}
+.yellowbar a:hover{text-decoration:underline;color:white}
 
 /* HERO */
 .hero{
  background-image:
- linear-gradient(rgba(0,0,0,.48),rgba(0,0,0,.65)),
+ linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.78)),
  url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200');
  background-size:cover;
  background-position:center;
- border:2px solid var(--copper);
+ border:1px solid var(--copper);
  border-radius:15px;
  margin-top:15px;
  padding:30px 18px;
  text-align:center;
  color:white;
  text-shadow:2px 2px 5px black;
- box-shadow:0 8px 25px rgba(0,0,0,.35);
+ box-shadow:0 8px 25px rgba(0,0,0,.4);
 }
 
 .hero h2{
  font-size:28px;
  margin:0;
+ color:var(--copper);
 }
 
 .hero-step{
@@ -138,28 +147,26 @@ body{
  font-size:14px;
 }
 
-.step-one{background:rgba(0,0,0,.7)}
+.step-one{background:rgba(0,0,0,.85)}
 .step-two{background:rgba(8,118,90,.92)}
-
 .step-three{
- background:rgba(199,123,69,.96);
- color:#172522;
+ background:rgba(212,154,98,.96);
+ color:#17120D;
  text-shadow:none;
 }
 
 /* CONTENT CARDS */
 .box{
- background:rgba(242,235,221,.97);
+ background:rgba(242,235,221,.98);
  color:#24352F;
  padding:20px;
  border:1px solid var(--copper);
  border-radius:14px;
  margin-top:15px;
- box-shadow:0 6px 18px rgba(0,0,0,.22);
+ box-shadow:0 6px 18px rgba(0,0,0,.3);
 }
 
 .box h2,.box h3{color:#075B49}
-
 .box p{margin-top:8px}
 
 /* FORM */
@@ -175,7 +182,7 @@ input:not([type="checkbox"]):not([type="file"]),select{
  padding:11px;
  margin-top:5px;
  background:var(--white);
- color:var(--dark);
+ color:#172522;
  border:2px solid #A8BDB0;
  border-radius:9px;
  font-size:15px;
@@ -195,17 +202,15 @@ input[type="file"]{
  background:#FFFDF7;
  border:1px solid #A8BDB0;
  border-radius:8px;
- color:var(--dark);
+ color:#172522;
 }
 
-input[type="checkbox"]{
- accent-color:var(--green2);
-}
+input[type="checkbox"]{accent-color:var(--green)}
 
 button{
  width:100%;
  padding:13px;
- background:var(--green2);
+ background:var(--green);
  color:white;
  border:1px solid var(--copper);
  border-radius:9px;
@@ -233,7 +238,7 @@ button:disabled{opacity:.6;cursor:wait}
 .success{
  background:var(--soft);
  color:#17483C;
- border:3px solid var(--green2);
+ border:3px solid var(--green);
  padding:18px;
  border-radius:13px;
  margin-top:18px;
@@ -242,7 +247,7 @@ button:disabled{opacity:.6;cursor:wait}
 }
 
 .success h2{
- color:var(--green2);
+ color:var(--green);
  font-size:24px;
  margin:0;
 }
@@ -250,7 +255,7 @@ button:disabled{opacity:.6;cursor:wait}
 .phone{
  font-size:20px;
  font-weight:bold;
- color:var(--green2);
+ color:var(--green);
 }
 
 .note{
@@ -334,7 +339,7 @@ button:disabled{opacity:.6;cursor:wait}
  border-radius:14px;
  overflow:hidden;
  min-height:360px;
- background:var(--green);
+ background:#090C0B;
  border:2px solid var(--copper);
  display:flex;
  align-items:center;
@@ -357,11 +362,26 @@ button:disabled{opacity:.6;cursor:wait}
  border-radius:8px;
  text-decoration:none;
  font-weight:bold;
+ margin:5px;
 }
+
+.contact-social{
+ display:inline-block;
+ color:white;
+ padding:10px 15px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin:5px;
+}
+
+.facebook{background:#1877F2}
+.tiktok{background:#111}
+.whatsapp{background:#25D366}
 
 /* TABLET AND MOBILE */
 @media(max-width:768px){
- body{padding:7px}
+ body{padding:7px;background-attachment:scroll}
 
  .header{
   gap:7px;
@@ -392,25 +412,14 @@ button:disabled{opacity:.6;cursor:wait}
 
  .box{padding:15px}
 
- .items{
-  grid-template-columns:repeat(2,minmax(0,1fr));
- }
-
+ .items{grid-template-columns:repeat(2,minmax(0,1fr))}
  .items img{height:105px}
 
- .team{
-  grid-template-columns:repeat(2,minmax(0,1fr));
- }
-
- .team img{
-  width:100px;
-  height:100px;
- }
+ .team{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .team img{width:100px;height:100px}
 
  .two-col-wrap{flex-direction:column}
-
  .left-form,.right-photo{width:100%}
-
  .right-photo{min-height:260px}
  .right-photo img{min-height:260px}
 }
@@ -444,10 +453,9 @@ button:disabled{opacity:.6;cursor:wait}
   <p>Call 0772321110 | Open Mon - Sat 8am - 6pm</p>
 
   <div class="social-links">
-   <a href="https://wa.me/231772321110" style="background:#25D366">WhatsApp</a>
-   <a href="#" style="background:#1877F2">Facebook</a>
-   <a href="#" style="background:#FF0000">YouTube</a>
-   <a href="#" style="background:black">TikTok</a>
+   <a href="https://wa.me/231772321110" style="background:#25D366" target="_blank" rel="noopener">WhatsApp</a>
+   <a href="https://www.facebook.com/matthew.b.barwu.2025" style="background:#1877F2" target="_blank" rel="noopener">Facebook</a>
+   <a href="https://www.tiktok.com/@matthewbbarwu" style="background:#111" target="_blank" rel="noopener">TikTok</a>
   </div>
  </div>
 
@@ -602,7 +610,15 @@ button:disabled{opacity:.6;cursor:wait}
   <input type="tel" id="custPhone" placeholder="0772...">
 
   <label>Date of Birth:</label>
-  <input type="date" id="dob">
+  <input
+   type="text"
+   id="dob"
+   placeholder="DD/MM/YYYY (Example: 05/05/2002)"
+   inputmode="numeric"
+   autocomplete="bday"
+   pattern="(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[0-2])/[0-9]{4}"
+   title="Enter your date of birth as DD/MM/YYYY, for example 05/05/2002"
+  >
 
   <label>Your Location:</label>
   <input type="text" id="location" placeholder="Example: Congo Town">
@@ -620,22 +636,22 @@ button:disabled{opacity:.6;cursor:wait}
   <input type="text" id="reqTotal" readonly placeholder="Will calculate automatically">
 
   <label>📸 Your Real Photo (Selfie):</label>
-  <input type="file" id="selfie" accept="image/*" capture="user">
+  <input type="file" id="selfie" accept="image/*">
 
   <label>📸 Item Photo - FRONT:</label>
-  <input type="file" id="itemFront" accept="image/*" capture="environment">
+  <input type="file" id="itemFront" accept="image/*">
 
   <label>📸 Item Photo - BACK:</label>
-  <input type="file" id="itemBack" accept="image/*" capture="environment">
+  <input type="file" id="itemBack" accept="image/*">
 
   <label>📸 Item Photo - LEFT SIDE:</label>
-  <input type="file" id="itemLeft" accept="image/*" capture="environment">
+  <input type="file" id="itemLeft" accept="image/*">
 
   <label>📸 Item Photo - RIGHT SIDE:</label>
-  <input type="file" id="itemRight" accept="image/*" capture="environment">
+  <input type="file" id="itemRight" accept="image/*">
 
   <label>🪪 Photo Of Your ID Card:</label>
-  <input type="file" id="idPhoto" accept="image/*" capture="environment">
+  <input type="file" id="idPhoto" accept="image/*">
 
   <p style="font-size:13px;color:#A52A2A">
    Your selfie and ID card must be separate, real photos.
@@ -698,15 +714,34 @@ button:disabled{opacity:.6;cursor:wait}
 
 </div>
 
-<div class="box" style="text-align:center">
- <h3>Contact M.B.B and K.B Pawn Shop</h3>
- <p>0772321110 | 0761413871</p>
- <p>matthewbbarwu@gmail.com</p>
- <p>St. Michael Junction, Japen Freeway, Grass Field Community, Liberia.</p>
+<div class="box" style="text-align:center;background:#090C0B;color:white">
+ <h3 style="color:#D49A62">Contact M.B.B and K.B Pawn Shop</h3>
 
- <a href="https://wa.me/231772321110" class="contact-link">
-  Contact Us On WhatsApp
+ <p>📞 0772321110 | 0761413871</p>
+ <p>✉️ matthewbbarwu49@gmail.com</p>
+ <p>📍 St. Michael Junction, Japen Freeway, Grass Field Community, Liberia.</p>
+
+ <a href="https://wa.me/231772321110"
+    class="contact-social whatsapp"
+    target="_blank" rel="noopener">
+  WhatsApp
  </a>
+
+ <a href="https://www.facebook.com/matthew.b.barwu.2025"
+    class="contact-social facebook"
+    target="_blank" rel="noopener">
+  Facebook
+ </a>
+
+ <a href="https://www.tiktok.com/@matthewbbarwu"
+    class="contact-social tiktok"
+    target="_blank" rel="noopener">
+  TikTok
+ </a>
+
+ <p style="font-size:12px;color:#ccc;margin-top:15px">
+  © M.B.B and K.B Pawn Shop. All rights reserved.
+ </p>
 </div>
 
 <script>
@@ -817,7 +852,7 @@ async function submitRequest(){
 
  const name = document.getElementById("fullName").value.trim();
  const phone = document.getElementById("custPhone").value.trim();
- const dob = document.getElementById("dob").value;
+ const dob = document.getElementById("dob").value.trim();
  const location = document.getElementById("location").value.trim();
 
  const item = document.getElementById("formItem").value.trim() ||
@@ -841,6 +876,27 @@ async function submitRequest(){
  if(!name || !phone || !dob || !location || !item ||
     !value || !amount || Number(amount)<=0){
   msg.innerHTML = "<b style='color:red'>Please fill in all information.</b>";
+  return;
+ }
+
+ /* Check the manually entered date: DD/MM/YYYY */
+ const dateMatch = dob.match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+
+ if(!dateMatch){
+  msg.innerHTML = "<b style='color:red'>Please enter your date of birth as DD/MM/YYYY, for example 05/05/2002.</b>";
+  return;
+ }
+
+ const day = Number(dateMatch[1]);
+ const month = Number(dateMatch[2]);
+ const year = Number(dateMatch[3]);
+ const dateCheck = new Date(year,month-1,day);
+
+ if(dateCheck.getFullYear()!==year ||
+    dateCheck.getMonth()!==month-1 ||
+    dateCheck.getDate()!==day ||
+    dateCheck > new Date()){
+  msg.innerHTML = "<b style='color:red'>Please enter a valid date of birth.</b>";
   return;
  }
 
@@ -884,10 +940,15 @@ async function submitRequest(){
    photos[key] = await preparePhoto(files[key]);
   }
 
+  /* Convert DD/MM/YYYY to YYYY-MM-DD for the existing records system */
+  const savedDob = year + "-" +
+   String(month).padStart(2,"0") + "-" +
+   String(day).padStart(2,"0");
+
   const payload = {
    fullName:name,
    phone:phone,
-   dob:dob,
+   dob:savedDob,
    location:location,
    itemName:item,
    itemType:item,
