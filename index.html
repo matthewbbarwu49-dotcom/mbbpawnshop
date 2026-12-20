@@ -7,1196 +7,1242 @@
 <title>M.B.B and K.B Pawn Shop - Monrovia</title>
 
 <style>
-* {
-  box-sizing: border-box;
+*{box-sizing:border-box}
+
+:root{
+ --black:#080A09;
+ --black2:#111614;
+ --green:#08765A;
+ --green2:#075B49;
+ --copper:#D49A62;
+ --cream:#F2EBDD;
+ --white:#FFFDF7;
+ --soft:#E5EDE7;
 }
 
-:root {
-  --green: #073B32;
-  --green2: #08765A;
-  --dark: #172522;
-  --cream: #F2EBDD;
-  --copper: #C77B45;
-  --soft: #DCEBE3;
-  --white: #FFFDF7;
+html{scroll-behavior:smooth}
+
+body{
+ font-family:Arial,sans-serif;
+ margin:0;
+ padding:16px;
+ background:
+ linear-gradient(rgba(0,0,0,.88),rgba(0,0,0,.92)),
+ url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200')
+ center/cover fixed;
+ color:var(--cream);
+ line-height:1.55;
 }
 
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 16px;
-  background:
-    linear-gradient(rgba(15,27,24,.22),rgba(15,27,24,.35)),
-    url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600')
-    center/cover fixed;
-  color: var(--dark);
-  line-height: 1.6;
+.header,.yellowbar,.hero,.box,.two-col-wrap{
+ width:100%;
+ max-width:1120px;
+ margin-left:auto;
+ margin-right:auto;
 }
 
-header {
-  max-width: 1200px;
-  margin: 0 auto 22px;
-  padding: 18px;
-  background: rgba(7,59,50,.94);
-  border: 1px solid rgba(255,255,255,.25);
-  border-radius: 20px;
-  box-shadow: 0 12px 30px rgba(0,0,0,.3),
-              inset 0 1px 0 rgba(255,255,255,.18);
-  color: white;
+/* HEADER */
+.header{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:16px;
+ background:#090C0B;
+ color:white;
+ padding:14px 20px;
+ border:1px solid var(--copper);
+ border-radius:14px 14px 0 0;
+ box-shadow:0 5px 20px rgba(0,0,0,.4);
 }
 
-.header-content {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  text-align: center;
+.header img{
+ width:82px;
+ height:82px;
+ flex:0 0 82px;
+ object-fit:cover;
+ border:3px solid var(--copper);
 }
 
-.header-content img {
-  width: 105px;
-  height: 105px;
-  object-fit: cover;
-  border-radius: 15px;
-  border: 2px solid var(--copper);
-  box-shadow: 0 5px 15px rgba(0,0,0,.25);
+.header img.left{border-radius:50%}
+.header img.right{border-radius:12px}
+
+.header h1{
+ margin:0;
+ color:var(--copper);
+ font-size:25px;
+ line-height:1.25;
 }
 
-.header-title {
-  flex: 1;
+.header p{margin:5px 0;color:#eee}
+
+.social-links{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:7px;
+ margin-top:9px;
 }
 
-.header-title h1 {
-  color: #fff;
-  margin: 0;
-  font-size: clamp(22px,4vw,36px);
+.social-links a{
+ color:white;
+ padding:6px 10px;
+ border-radius:6px;
+ text-decoration:none;
+ font-size:12px;
+ font-weight:bold;
+ transition:.2s;
 }
 
-.header-title p {
-  margin: 5px 0;
-  color: #F4E5D2;
+.social-links a:hover{opacity:.8;transform:translateY(-2px)}
+
+/* NAVIGATION */
+.yellowbar{
+ background:#171C19;
+ text-align:center;
+ padding:10px;
+ border:1px solid var(--copper);
+ border-top:0;
+ border-radius:0 0 10px 10px;
+ font-weight:bold;
 }
 
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin-top: 15px;
+.yellowbar a{
+ color:var(--copper);
+ text-decoration:none;
+ margin:4px 7px;
+ display:inline-block;
+ font-size:14px;
 }
 
-.social-links a {
-  color: white;
-  text-decoration: none;
-  background: rgba(255,255,255,.12);
-  padding: 8px 14px;
-  border-radius: 30px;
-  border: 1px solid rgba(255,255,255,.2);
-  font-weight: bold;
+.yellowbar a:hover{text-decoration:underline;color:white}
+
+/* HERO */
+.hero{
+ background-image:
+ linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.78)),
+ url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1200');
+ background-size:cover;
+ background-position:center;
+ border:1px solid var(--copper);
+ border-radius:15px;
+ margin-top:15px;
+ padding:30px 18px;
+ text-align:center;
+ color:white;
+ text-shadow:2px 2px 5px black;
+ box-shadow:0 8px 25px rgba(0,0,0,.4);
 }
 
-.social-links a:hover {
-  background: var(--copper);
+.hero h2{
+ font-size:28px;
+ margin:0;
+ color:var(--copper);
 }
 
-.hero {
-  max-width: 1200px;
-  min-height: 330px;
-  margin: 0 auto 25px;
-  padding: 45px 25px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  color: white;
-  border-radius: 22px;
-  overflow: hidden;
-  background:
-    linear-gradient(rgba(0,0,0,.42),rgba(0,0,0,.48)),
-    url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1600')
-    center/cover;
-  box-shadow: 0 15px 35px rgba(0,0,0,.3);
+.hero-step{
+ padding:12px;
+ border-radius:10px;
+ flex:1;
+ min-width:145px;
+ font-size:14px;
 }
 
-.hero h2 {
-  font-size: clamp(28px,5vw,48px);
-  margin: 0 0 10px;
-  color: white;
-  text-shadow: 0 3px 8px rgba(0,0,0,.6);
+.step-one{background:rgba(0,0,0,.85)}
+.step-two{background:rgba(8,118,90,.92)}
+.step-three{
+ background:rgba(212,154,98,.96);
+ color:#17120D;
+ text-shadow:none;
 }
 
-.hero p {
-  font-size: 18px;
-  max-width: 700px;
+/* CONTENT CARDS: TRANSPARENT GLASS */
+.box{
+ background:rgba(242,235,221,.68);
+ -webkit-backdrop-filter:blur(14px);
+ backdrop-filter:blur(14px);
+ color:#24352F;
+ padding:20px;
+ border:1px solid rgba(212,154,98,.85);
+ border-radius:14px;
+ margin-top:15px;
+ box-shadow:
+  0 8px 24px rgba(0,0,0,.3),
+  inset 0 1px 0 rgba(255,255,255,.55);
 }
 
-.hero-steps {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 15px;
+.box h2,.box h3{color:#075B49}
+.box p{margin-top:8px}
+
+/* FORM */
+label{
+ display:block;
+ margin-top:13px;
+ font-weight:bold;
+ color:#17483C;
 }
 
-.hero-steps span {
-  background: rgba(7,59,50,.85);
-  padding: 10px 17px;
-  border-radius: 30px;
-  border: 1px solid rgba(255,255,255,.3);
-  font-weight: bold;
+input:not([type="checkbox"]):not([type="file"]),select{
+ width:100%;
+ padding:11px;
+ margin-top:5px;
+ background:var(--white);
+ color:#172522;
+ border:2px solid #A8BDB0;
+ border-radius:9px;
+ font-size:15px;
 }
 
-main {
-  max-width: 1200px;
-  margin: auto;
+input:focus,select:focus{
+ outline:none;
+ border-color:var(--copper);
+ box-shadow:0 0 5px rgba(199,123,69,.4);
 }
 
-.box {
-  background: rgba(255,253,247,.86);
-  backdrop-filter: blur(13px);
-  -webkit-backdrop-filter: blur(13px);
-  border: 1px solid rgba(212,154,98,.65);
-  border-radius: 19px;
-  padding: 24px;
-  margin-bottom: 23px;
-  color: #24352F;
-  box-shadow:
-    0 13px 30px rgba(0,0,0,.2),
-    inset 0 1px 0 rgba(255,255,255,.8);
+input[type="file"]{
+ display:block;
+ width:100%;
+ padding:9px;
+ margin-top:5px;
+ background:#FFFDF7;
+ border:1px solid #A8BDB0;
+ border-radius:8px;
+ color:#172522;
 }
 
-.box h2,
-.box h3 {
-  color: var(--green);
+input[type="checkbox"]{accent-color:var(--green)}
+
+/* DATE OF BIRTH SELECTORS */
+.dob-picker{
+ display:grid;
+ grid-template-columns:1fr 1.5fr 1.2fr;
+ gap:8px;
 }
 
-.section-title {
-  text-align: center;
-  color: var(--green);
-  margin-top: 0;
+.dob-picker select{
+ min-width:0;
 }
 
-.two-col-wrap {
-  display: grid;
-  grid-template-columns: 1.15fr .85fr;
-  gap: 22px;
-  align-items: start;
+#dobMessage{
+ font-size:12px;
+ color:#17483C;
+ margin:6px 0 0;
 }
 
-.left-form,
-.right-photo {
-  min-width: 0;
+/* PHOTO PREVIEWS */
+.photo-upload-row{
+ display:flex;
+ align-items:center;
+ gap:10px;
+ margin-top:5px;
 }
 
-.right-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 600px;
-  object-fit: cover;
-  border-radius: 15px;
-  border: 3px solid rgba(199,123,69,.7);
-  box-shadow: 0 12px 25px rgba(0,0,0,.22);
+.photo-upload-row input[type="file"]{
+ flex:1;
+ min-width:0;
 }
 
-.team-grid,
-.items-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
-  gap: 17px;
+.photo-preview{
+ width:105px;
+ height:85px;
+ flex:0 0 105px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ overflow:hidden;
+ border:2px solid #A8BDB0;
+ border-radius:9px;
+ background:rgba(255,253,247,.8);
 }
 
-.team-card,
-.item-card {
-  background: rgba(255,255,255,.68);
-  border: 1px solid rgba(7,59,50,.15);
-  border-radius: 16px;
-  padding: 15px;
-  text-align: center;
-  box-shadow: 0 7px 17px rgba(0,0,0,.12),
-              inset 0 1px 0 white;
+.photo-preview[hidden]{
+ display:none;
 }
 
-.team-card img,
-.item-card img {
-  width: 100%;
-  height: 175px;
-  object-fit: cover;
-  border-radius: 12px;
-  box-shadow: 0 5px 12px rgba(0,0,0,.16);
+.photo-preview img{
+ width:100%;
+ height:100%;
+ object-fit:cover;
+ display:block;
 }
 
-.team-card h3,
-.item-card h3 {
-  margin-bottom: 4px;
+.photo-preview-placeholder{
+ font-size:11px;
+ color:#65776C;
+ text-align:center;
+ padding:5px;
 }
 
-label {
-  display: block;
-  font-weight: bold;
-  margin: 13px 0 5px;
-  color: #173B30;
+button{
+ width:100%;
+ padding:13px;
+ background:var(--green);
+ color:white;
+ border:1px solid var(--copper);
+ border-radius:9px;
+ font-size:17px;
+ font-weight:bold;
+ margin-top:18px;
+ cursor:pointer;
 }
 
-input,
-select,
-textarea {
-  width: 100%;
-  padding: 12px;
-  border: 1px solid #B8C9BF;
-  border-radius: 10px;
-  background: rgba(255,255,255,.92);
-  color: #172522;
-  font-size: 15px;
-  outline: none;
+button:hover{background:#064C3C}
+button:disabled{opacity:.6;cursor:wait}
+
+.agree{
+ background:#FFF0D9;
+ color:#53371E;
+ border:2px solid var(--copper);
+ padding:13px;
+ border-radius:10px;
+ margin-top:14px;
+ font-size:15px;
+ line-height:1.6;
+ display:none;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
-  border-color: var(--green2);
-  box-shadow: 0 0 0 3px rgba(8,118,90,.13);
+.success{
+ background:var(--soft);
+ color:#17483C;
+ border:3px solid var(--green);
+ padding:18px;
+ border-radius:13px;
+ margin-top:18px;
+ text-align:center;
+ display:none;
 }
 
-input[type="file"] {
-  padding: 9px;
-  background: rgba(255,255,255,.8);
+.success h2{
+ color:var(--green);
+ font-size:24px;
+ margin:0;
 }
 
-.dob-picker {
-  display: grid;
-  grid-template-columns: 1fr 1.4fr 1.3fr;
-  gap: 9px;
+.phone{
+ font-size:20px;
+ font-weight:bold;
+ color:var(--green);
 }
 
-.small {
-  font-size: 13px;
-  color: #52645B;
+.note{
+ background:var(--soft);
+ color:#17483C;
+ padding:11px;
+ border-radius:9px;
+ margin-top:10px;
 }
 
-.photo-preview {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: 9px;
-  padding: 9px;
-  background: rgba(220,235,227,.8);
-  border: 1px solid rgba(7,59,50,.2);
-  border-radius: 12px;
+.small{font-size:13px}
+
+/* ITEMS */
+.items{
+ display:grid;
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ gap:12px;
+ text-align:center;
 }
 
-.photo-preview[hidden] {
-  display: none;
+.items div{
+ background:#E1EADF;
+ color:#24352F;
+ border:1px solid #B9CDBF;
+ padding:10px;
+ border-radius:11px;
+ font-weight:bold;
 }
 
-.photo-preview img {
-  width: 115px;
-  height: 95px;
-  object-fit: cover;
-  border-radius: 9px;
-  border: 2px solid var(--green2);
-  background: white;
+.items img{
+ width:100%;
+ height:115px;
+ object-fit:cover;
+ border-radius:8px;
+ display:block;
+ margin-bottom:8px;
 }
 
-.preview-details {
-  min-width: 0;
-  overflow-wrap: anywhere;
+/* FOUNDERS AND MANAGERS */
+.team{
+ display:grid;
+ grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:14px;
+ text-align:center;
 }
 
-.preview-details strong {
-  color: var(--green);
-  display: block;
+.team div{
+ background:#E5E9DE;
+ color:#24352F;
+ border:1px solid var(--copper);
+ padding:16px 12px;
+ border-radius:13px;
+ font-size:14px;
 }
 
-button,
-.btn {
-  display: inline-block;
-  border: none;
-  background: linear-gradient(135deg,var(--green),var(--green2));
-  color: white;
-  padding: 13px 20px;
-  border-radius: 11px;
-  cursor: pointer;
-  font-weight: bold;
-  font-size: 15px;
-  text-decoration: none;
-  box-shadow: 0 6px 13px rgba(0,0,0,.2),
-              inset 0 1px 0 rgba(255,255,255,.2);
-  transition: transform .2s, box-shadow .2s;
+.team img{
+ width:115px;
+ height:115px;
+ object-fit:cover;
+ border-radius:50%;
+ border:3px solid var(--copper);
+ display:block;
+ margin:0 auto 12px;
 }
 
-button:hover,
-.btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 9px 18px rgba(0,0,0,.24);
+/* APPLICATION AND PHOTO LAYOUT */
+.two-col-wrap{
+ display:flex;
+ gap:16px;
+ align-items:stretch;
 }
 
-button:disabled {
-  opacity: .6;
-  cursor: wait;
-  transform: none;
+.left-form{
+ width:52%;
+ flex:none;
 }
 
-.primary-btn {
-  width: 100%;
-  margin-top: 18px;
-  background: linear-gradient(135deg,#08765A,#073B32);
-  padding: 16px;
-  font-size: 17px;
+.right-photo{
+ width:48%;
+ flex:none;
+ border-radius:14px;
+ overflow:hidden;
+ min-height:360px;
+ background:#090C0B;
+ border:2px solid var(--copper);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ margin-top:15px;
 }
 
-.calculator-result {
-  background: rgba(220,235,227,.85);
-  border: 1px solid rgba(7,59,50,.18);
-  padding: 15px;
-  border-radius: 12px;
-  margin-top: 14px;
+.right-photo img{
+ width:100%;
+ height:100%;
+ min-height:360px;
+ object-fit:cover;
 }
 
-.notice {
-  padding: 13px;
-  border-radius: 10px;
-  background: rgba(199,123,69,.13);
-  border-left: 4px solid var(--copper);
-  margin: 12px 0;
+.contact-link{
+ display:inline-block;
+ background:#25D366;
+ color:white;
+ padding:11px 18px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin:5px;
 }
 
-#successBox {
-  display: none;
-  margin-top: 18px;
-  padding: 18px;
-  border-radius: 13px;
-  background: rgba(220,235,227,.95);
-  border: 1px solid var(--green2);
+.contact-social{
+ display:inline-block;
+ color:white;
+ padding:10px 15px;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+ margin:5px;
 }
 
-#formMsg {
-  font-weight: bold;
-  margin-top: 12px;
+.facebook{background:#1877F2}
+.tiktok{background:#111}
+.whatsapp{background:#25D366}
+
+/* TABLET AND MOBILE */
+@media(max-width:768px){
+ body{padding:7px;background-attachment:scroll}
+
+ .header{
+  gap:7px;
+  padding:10px 7px;
+ }
+
+ .header img{
+  width:58px;
+  height:58px;
+  flex-basis:58px;
+ }
+
+ .header h1{font-size:17px}
+ .header p{font-size:11px}
+
+ .social-links{gap:4px}
+
+ .social-links a{
+  font-size:10px;
+  padding:5px 7px;
+ }
+
+ .yellowbar{padding:8px 5px}
+ .yellowbar a{font-size:12px;margin:4px}
+
+ .hero{padding:24px 12px}
+ .hero h2{font-size:22px}
+
+ .box{padding:15px}
+
+ .items{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .items img{height:105px}
+
+ .team{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .team img{width:100px;height:100px}
+
+ .two-col-wrap{flex-direction:column}
+ .left-form,.right-photo{width:100%}
+ .right-photo{min-height:260px}
+ .right-photo img{min-height:260px}
 }
 
-.rules-list li,
-.steps-list li {
-  margin-bottom: 9px;
-}
+@media(max-width:420px){
+ .header img{
+  width:48px;
+  height:48px;
+  flex-basis:48px;
+ }
 
-footer {
-  max-width: 1200px;
-  margin: 25px auto 0;
-  padding: 28px 20px;
-  background: rgba(7,59,50,.95);
-  color: white;
-  text-align: center;
-  border-radius: 19px;
-  box-shadow: 0 12px 25px rgba(0,0,0,.28);
-}
+ .header h1{font-size:14px}
+ .header p{font-size:10px}
 
-footer a {
-  color: #F3C49D;
-}
+ .team{grid-template-columns:1fr 1fr}
+ .team div{padding:12px 7px;font-size:12px}
 
-.contact-details {
-  line-height: 2;
-}
+ .hero-step{min-width:100%}
 
-@media(max-width:750px) {
-  body {
-    padding: 9px;
-    background-attachment: scroll;
-  }
+ .photo-upload-row{
+  gap:7px;
+ }
 
-  .header-content {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  .header-content img {
-    width: 82px;
-    height: 82px;
-  }
-
-  .header-title {
-    flex-basis: 100%;
-    order: 3;
-  }
-
-  .two-col-wrap {
-    grid-template-columns: 1fr;
-  }
-
-  .box {
-    padding: 17px;
-  }
-
-  .hero {
-    min-height: 290px;
-    padding: 30px 15px;
-  }
-
-  .dob-picker {
-    grid-template-columns: 1fr 1.3fr 1.2fr;
-    gap: 6px;
-  }
-
-  .dob-picker select {
-    padding: 10px 5px;
-    font-size: 14px;
-  }
-}
-
-@media(max-width:390px) {
-  .photo-preview img {
-    width: 90px;
-    height: 85px;
-  }
+ .photo-preview{
+  width:82px;
+  height:75px;
+  flex-basis:82px;
+ }
 }
 </style>
 </head>
 
 <body>
 
-<header>
-  <div class="header-content">
-    <img src="owner.jpg" class="left" alt="M.B.B Pawn Shop">
-    <div class="header-title">
-      <h1>M.B.B AND K.B PAWN SHOP</h1>
-      <p>Reliable Pawn Services in Monrovia, Liberia</p>
-      <p>Trust • Respect • Reliable Service</p>
-    </div>
-    <img src="logo.jpg" class="right" alt="M.B.B and K.B Pawn Shop Logo">
-  </div>
+<div class="header">
+ <img src="owner.jpg" class="left" alt="Owner">
+
+ <div style="text-align:center;flex:1;padding:0 5px">
+  <h1>M.B.B and K.B PAWN SHOP</h1>
+  <p>Monrovia, Liberia | Fast cash in 10 minutes</p>
+  <p>Call 0772321110 | Open Mon - Sat 8am - 6pm</p>
 
   <div class="social-links">
-    <a href="https://wa.me/231772321110" target="_blank">WhatsApp</a>
-    <a href="https://www.facebook.com/matthew.b.barwu.2025" target="_blank">Facebook</a>
-    <a href="https://www.tiktok.com/@matthewbbarwu" target="_blank">TikTok</a>
+   <a href="https://wa.me/231772321110" style="background:#25D366" target="_blank" rel="noopener">WhatsApp</a>
+   <a href="https://www.facebook.com/matthew.b.barwu.2025" style="background:#1877F2" target="_blank" rel="noopener">Facebook</a>
+   <a href="https://www.tiktok.com/@matthewbbarwu" style="background:#111" target="_blank" rel="noopener">TikTok</a>
   </div>
-</header>
+ </div>
 
-<section class="hero">
-  <h2>YOU GIVE PHONE - WE GIVE CASH!</h2>
-  <p>Bring your valuable item and receive cash based on its condition and estimated value.</p>
-  <div class="hero-steps">
-    <span>1. Bring Your Item</span>
-    <span>2. Get an Evaluation</span>
-    <span>3. Receive Cash</span>
-  </div>
-</section>
+ <img src="logo.jpg" class="right" alt="Logo">
+</div>
 
-<main>
+<div class="yellowbar">
+ <a href="#items">Items We Accept</a> |
+ <a href="#calc">Calculator</a> |
+ <a href="#about">About The Business</a> |
+ <a href="#rules">Rules</a> |
+ <a href="#apply">Apply</a>
+</div>
 
-<section class="box">
-  <h2 class="section-title">ABOUT OUR BUSINESS</h2>
-  <p>
-    M.B.B and K.B Pawn Shop is a locally operated business in Liberia,
-    established by Matthew B. Barwu and Kormla Barwu.
-    We provide customers with an opportunity to exchange eligible
-    valuable items for cash under agreed terms.
-  </p>
-  <p>
-    Our goal is to provide a respectful, clear and reliable service
-    while keeping proper records of every customer transaction.
-  </p>
-</section>
+<div class="hero">
+ <h2>🤝 YOU GIVE PHONE - WE GIVE CASH!</h2>
 
-<section class="box">
-  <h2 class="section-title">HOW OUR BUSINESS WORKS</h2>
-  <ol class="steps-list">
-    <li>Customer submits an application.</li>
-    <li>Customer provides personal and contact information.</li>
-    <li>Customer uploads clear pictures of the item and identification.</li>
-    <li>Our team reviews the application and item information.</li>
-    <li>The item is evaluated and an amount is discussed.</li>
-    <li>Both sides agree to the terms before any transaction.</li>
-    <li>Records are kept for the transaction.</li>
-  </ol>
-</section>
+ <p style="font-size:17px;font-weight:bold">
+ You bring an item, we give you money.<br>
+ Pay back + 12% and collect your item.
+ </p>
 
-<section class="box">
-  <h2 class="section-title">OUR FOUNDERS AND MANAGEMENT</h2>
-
-  <div class="team-grid">
-    <div class="team-card">
-      <img src="founder.jpg" alt="Founder Matthew B. Barwu">
-      <h3>Matthew B. Barwu</h3>
-      <strong>Founder / CEO</strong>
-      <p>Responsible for business leadership and overall operations.</p>
-    </div>
-
-    <div class="team-card">
-      <img src="owner.jpg" alt="Shop Manager">
-      <h3>Shop Manager</h3>
-      <strong>Manager</strong>
-      <p>Handles daily shop activities, cash and customer items.</p>
-    </div>
-
-    <div class="team-card">
-      <img src="manager.jpg" alt="Assistant Manager">
-      <h3>Assistant Manager</h3>
-      <strong>Assistant Manager</strong>
-      <p>Assists with customer service and business records.</p>
-    </div>
-  </div>
-</section>
-
-<section class="box">
-  <h2 class="section-title">ITEMS WE ACCEPT</h2>
-
-  <div class="items-grid">
-    <div class="item-card">
-      <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500" alt="Mobile phone">
-      <h3>Mobile Phones</h3>
-    </div>
-
-    <div class="item-card">
-      <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=500" alt="Television">
-      <h3>Televisions</h3>
-    </div>
-
-    <div class="item-card">
-      <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=500" alt="Refrigerator">
-      <h3>Fridges and Ice Boxes</h3>
-    </div>
-
-    <div class="item-card">
-      <img src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=500" alt="Generator">
-      <h3>Generators</h3>
-    </div>
+ <div style="display:flex;justify-content:center;gap:10px;margin-top:15px;flex-wrap:wrap">
+  <div class="hero-step step-one">
+   📱<br><b>1. Bring Your Item</b><br>
+   Phone, TV, Generator, Ice Box
   </div>
 
-  <p><strong>Other items considered:</strong> Laptops, freezers, watches and other valuable items, subject to evaluation.</p>
-</section>
-
-<section class="box">
-  <h2 class="section-title">CASH ESTIMATE CALCULATOR</h2>
-
-  <p>Use this calculator to get an estimate before submitting your application.</p>
-
-  <label for="itemType">Select Item Type</label>
-  <select id="itemType">
-    <option value="">Choose an item</option>
-    <option>Mobile Phone</option>
-    <option>Television</option>
-    <option>Fridge / Ice Box</option>
-    <option>Generator</option>
-    <option>Laptop</option>
-    <option>Freezer</option>
-    <option>Watch</option>
-    <option>Other</option>
-  </select>
-
-  <label for="itemValue">Estimated Item Value (LRD)</label>
-  <input type="number" id="itemValue" min="1" placeholder="Enter item value" oninput="showMax()">
-
-  <div class="calculator-result" id="maxMsg">
-    Enter your item's estimated value to see the possible cash estimate.
+  <div class="hero-step step-two">
+   💰<br><b>2. We Give Cash</b><br>
+   50% or 60% of value
   </div>
 
-  <label for="wantMoney">Amount You Want (LRD)</label>
-  <input type="number" id="wantMoney" min="1" placeholder="Enter amount requested" oninput="showAgree()">
-
-  <div class="calculator-result" id="agreeBox">
-    Your estimated repayment will appear here.
+  <div class="hero-step step-three">
+   ✅<br><b>3. Pay Back</b><br>
+   10,000 = 11,200 LRD
   </div>
-</section>
+ </div>
+</div>
 
-<section class="box">
-  <h2 class="section-title">CUSTOMER APPLICATION</h2>
+<div id="about" class="box">
+ <h2>🏢 About The Business</h2>
 
-  <div class="notice">
-    Please provide accurate information and clear photographs.
-    Your application information and uploaded photos are sent to our
-    private business records for review.
-  </div>
+ <p>
+ <b>M.B.B and K.B Pawn Shop</b> was founded in Monrovia, Liberia
+ by Matthew B. Barwu and his sister Kormla Barwu, to help ordinary
+ people get fast cash in emergencies without going to a bank.
+ You bring your phone, TV, Generator, Ice Box or Laptop.
+ We inspect the item and discuss the amount with you.
+ </p>
 
-  <div class="two-col-wrap">
+ <h3>💰 Funding Of The Business</h3>
+ <p>
+ This business is funded by its founders from their own savings.
+ The money we give customers comes from our business fund.
+ As the business grows, we put profit back into the fund to help
+ more customers.
+ </p>
 
-    <div class="left-form">
+ <h3>⚙️ How It Runs</h3>
+ <p>
+ 1. The customer brings the item and an ID card.<br>
+ 2. We inspect the FRONT, BACK, LEFT and RIGHT of the item.<br>
+ 3. We check the customer's ID and selfie.<br>
+ 4. We agree on the item's value and the amount to give.<br>
+ 5. The customer takes the cash, and we keep the item safely.<br>
+ 6. The customer pays back the agreed amount and collects the item.<br>
+ 7. Any late payment or extra charge must be explained in the written agreement.
+ </p>
 
-      <form id="applicationForm" onsubmit="submitRequest(event)">
+ <h3>👥 Founders & Managers</h3>
 
-        <label for="fullName">Full Name</label>
-        <input type="text" id="fullName" required placeholder="Enter your full name">
-
-        <label for="custPhone">Your Phone Number</label>
-        <input type="tel" id="custPhone" required placeholder="Enter your phone number">
-
-        <label>Date of Birth</label>
-        <div class="dob-picker">
-          <select id="dobDay" aria-label="Day of birth" required>
-            <option value="">Day</option>
-          </select>
-
-          <select id="dobMonth" aria-label="Month of birth" required>
-            <option value="">Month</option>
-            <option value="1">January</option>
-            <option value="2">February</option>
-            <option value="3">March</option>
-            <option value="4">April</option>
-            <option value="5">May</option>
-            <option value="6">June</option>
-            <option value="7">July</option>
-            <option value="8">August</option>
-            <option value="9">September</option>
-            <option value="10">October</option>
-            <option value="11">November</option>
-            <option value="12">December</option>
-          </select>
-
-          <select id="dobYear" aria-label="Year of birth" required>
-            <option value="">Year</option>
-          </select>
-        </div>
-
-        <input type="hidden" id="dob">
-
-        <p class="small" id="dobMessage">
-          Select your day, month and year of birth.
-        </p>
-
-        <label for="location">Your Location</label>
-        <input type="text" id="location" required placeholder="Enter your community or location">
-
-        <label for="formItem">Item Name</label>
-        <input type="text" id="formItem" required placeholder="Name of the item">
-
-        <label for="formValue">Estimated Item Value (LRD)</label>
-        <input type="number" id="formValue" min="1" required placeholder="Item value">
-
-        <label for="reqAmount">Amount Requested (LRD)</label>
-        <input type="number" id="reqAmount" min="1" required placeholder="Amount requested">
-
-        <label for="reqTotal">Estimated Payback Amount (LRD)</label>
-        <input type="number" id="reqTotal" readonly placeholder="Calculated automatically">
-
-        <h3>Customer and Item Photos</h3>
-        <p class="small">Choose each picture. A preview will appear so you can check it before submitting.</p>
-
-        <label for="selfie">1. Your Selfie</label>
-        <input type="file" id="selfie" accept="image/*" required>
-        <div class="photo-preview" id="selfiePreviewWrap" hidden>
-          <img id="selfiePreview" alt="Selfie preview">
-          <div class="preview-details"><strong>Selfie preview</strong><span id="selfiePreviewName"></span></div>
-        </div>
-
-        <label for="itemFront">2. Item Front Picture</label>
-        <input type="file" id="itemFront" accept="image/*" required>
-        <div class="photo-preview" id="itemFrontPreviewWrap" hidden>
-          <img id="itemFrontPreview" alt="Item front preview">
-          <div class="preview-details"><strong>Front picture</strong><span id="itemFrontPreviewName"></span></div>
-        </div>
-
-        <label for="itemBack">3. Item Back Picture</label>
-        <input type="file" id="itemBack" accept="image/*" required>
-        <div class="photo-preview" id="itemBackPreviewWrap" hidden>
-          <img id="itemBackPreview" alt="Item back preview">
-          <div class="preview-details"><strong>Back picture</strong><span id="itemBackPreviewName"></span></div>
-        </div>
-
-        <label for="itemLeft">4. Item Left Side Picture</label>
-        <input type="file" id="itemLeft" accept="image/*" required>
-        <div class="photo-preview" id="itemLeftPreviewWrap" hidden>
-          <img id="itemLeftPreview" alt="Item left side preview">
-          <div class="preview-details"><strong>Left side picture</strong><span id="itemLeftPreviewName"></span></div>
-        </div>
-
-        <label for="itemRight">5. Item Right Side Picture</label>
-        <input type="file" id="itemRight" accept="image/*" required>
-        <div class="photo-preview" id="itemRightPreviewWrap" hidden>
-          <img id="itemRightPreview" alt="Item right side preview">
-          <div class="preview-details"><strong>Right side picture</strong><span id="itemRightPreviewName"></span></div>
-        </div>
-
-        <label for="idPhoto">6. Identification Card Picture</label>
-        <input type="file" id="idPhoto" accept="image/*" required>
-        <div class="photo-preview" id="idPhotoPreviewWrap" hidden>
-          <img id="idPhotoPreview" alt="Identification card preview">
-          <div class="preview-details"><strong>ID card preview</strong><span id="idPhotoPreviewName"></span></div>
-        </div>
-
-        <label>
-          <input type="checkbox" id="consent" required style="width:auto">
-          I confirm that the information I provided is correct and agree to have it reviewed by the shop.
-        </label>
-
-        <button type="submit" class="primary-btn" id="sendBtn">
-          SUBMIT APPLICATION
-        </button>
-
-        <p id="formMsg" role="status"></p>
-
-        <div id="successBox">
-          <h3>Application Submitted</h3>
-          <p id="successText"></p>
-          <a href="#" id="waBtn" class="btn" target="_blank">Continue to WhatsApp</a>
-        </div>
-
-      </form>
-    </div>
-
-    <div class="right-photo">
-      <img src="big-photo.jpg" alt="M.B.B and K.B Pawn Shop">
-      <h3>We Value Your Trust</h3>
-      <p>
-        Our team will review the information you submit.
-        Please make sure all pictures are clear and show the actual item.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<section class="box">
-  <h2 class="section-title">CUSTOMER RULES AND IMPORTANT INFORMATION</h2>
-
-  <ul class="rules-list">
-    <li>Customers must provide correct personal information.</li>
-    <li>Customers must provide clear photographs of the item.</li>
-    <li>Items are subject to inspection and evaluation.</li>
-    <li>The amount offered depends on the item's value and condition.</li>
-    <li>The customer and shop must agree on the transaction terms before proceeding.</li>
-    <li>Submitting an application does not automatically mean that it has been approved.</li>
-    <li>Customers should only submit information and photographs they are authorized to provide.</li>
-  </ul>
-</section>
-
-</main>
-
-<footer>
-  <h2>M.B.B AND K.B PAWN SHOP</h2>
-
-  <div class="contact-details">
-    <p><strong>Founder / CEO:</strong> Matthew B. Barwu</p>
-    <p><strong>Co-founder:</strong> Kormla Barwu</p>
-    <p><strong>Phone:</strong> 0772321110 | 0761413871</p>
-    <p><strong>Email:</strong> <a href="mailto:matthewbbarwu49@gmail.com">matthewbbarwu49@gmail.com</a></p>
-    <p><strong>Location:</strong> St. Michael Junction, Japen Freeway, Grass Field Community, Montserrado County, Liberia</p>
-    <p><strong>Opening Hours:</strong> Monday - Saturday, 8:00 AM - 6:00 PM</p>
+ <div class="team">
+  <div>
+   <img src="founder.jpg" alt="Founder">
+   <b>Founder / CEO</b><br>
+   Matthew B. Barwu<br>
+   Founder of M.B.B and K.B Pawn Shop
   </div>
 
-  <p>
-    <a href="https://wa.me/231772321110" target="_blank">WhatsApp</a> |
-    <a href="https://www.facebook.com/matthew.b.barwu.2025" target="_blank">Facebook</a> |
-    <a href="https://www.tiktok.com/@matthewbbarwu" target="_blank">TikTok</a>
+  <div>
+   <img src="owner.jpg" alt="Manager">
+   <b>Manager</b><br>
+   Manager - St. Michael Junction, Japen Freeway,
+   Grass Field Community<br>
+   Handles daily cash and items
+  </div>
+
+  <div>
+   <img src="manager.jpg" alt="Assistant Manager">
+   <b>Assistant Manager</b><br>
+   Handles customers and records
+  </div>
+ </div>
+
+ <p class="small">You can bring valuable items for inspection.</p>
+</div>
+
+<div id="items" class="box">
+ <h2>Items We Accept</h2>
+
+ <div class="items">
+  <div>
+   <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400" alt="Phone">
+   Phones
+  </div>
+  <div>
+   <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400" alt="TV">
+   TVs
+  </div>
+  <div>
+   <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400" alt="Fridge">
+   Fridges / Ice Box
+  </div>
+  <div>
+   <img src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=400" alt="Generator">
+   Generators
+  </div>
+ </div>
+
+ <p>We also accept laptops, freezers, watches and more.</p>
+</div>
+
+<div id="calc" class="box">
+ <h2>🧮 1. Calculate Your Loan - 12%</h2>
+ <p>We can discuss 50% or 60% of your item's value.</p>
+
+ <label>What Item Are You Bringing?</label>
+ <input type="text" id="itemType" placeholder="Example: iPhone 11, TV, Generator">
+
+ <label>What Is Your Item Value? (LRD)</label>
+ <input type="number" id="itemValue" placeholder="Example: 50000" oninput="showMax()">
+
+ <p id="maxMsg" class="note">Type your item value to see an estimate.</p>
+
+ <label>How Much Money Do You Want? (LRD)</label>
+ <input type="number" id="wantMoney" placeholder="Example: 10000" oninput="showAgree()">
+
+ <div id="agreeBox" class="agree"></div>
+</div>
+
+<div class="two-col-wrap">
+
+<div class="left-form">
+ <div id="apply" class="box">
+  <h2>📝 2. Fill Your Information</h2>
+
+  <label>Full Name:</label>
+  <input type="text" id="fullName" placeholder="Your full name">
+
+  <label>Phone Number:</label>
+  <input type="tel" id="custPhone" placeholder="0772...">
+
+  <label>Date of Birth:</label>
+
+  <div class="dob-picker">
+   <select id="dobDay" aria-label="Day of birth">
+    <option value="">Day</option>
+   </select>
+
+   <select id="dobMonth" aria-label="Month of birth">
+    <option value="">Month</option>
+    <option value="1">January</option>
+    <option value="2">February</option>
+    <option value="3">March</option>
+    <option value="4">April</option>
+    <option value="5">May</option>
+    <option value="6">June</option>
+    <option value="7">July</option>
+    <option value="8">August</option>
+    <option value="9">September</option>
+    <option value="10">October</option>
+    <option value="11">November</option>
+    <option value="12">December</option>
+   </select>
+
+   <select id="dobYear" aria-label="Year of birth">
+    <option value="">Year</option>
+   </select>
+  </div>
+
+  <input type="hidden" id="dob">
+
+  <p id="dobMessage">
+   Select your day, month and year of birth.
   </p>
 
-  <p>© 2026 M.B.B and K.B Pawn Shop. All Rights Reserved.</p>
-</footer>
+  <label>Your Location:</label>
+  <input type="text" id="location" placeholder="Example: Congo Town">
+
+  <label>Item Name / Type:</label>
+  <input type="text" id="formItem" placeholder="Example: Samsung phone">
+
+  <label>Item Value (LRD):</label>
+  <input type="number" id="formValue" placeholder="Example: 50000">
+
+  <label>Amount You Want (LRD):</label>
+  <input type="number" id="reqAmount" placeholder="Example: 10000" oninput="syncAmounts()">
+
+  <label>Estimated Amount To Pay Back (12% included):</label>
+  <input type="text" id="reqTotal" readonly placeholder="Will calculate automatically">
+
+  <label>📸 Your Real Photo (Selfie):</label>
+  <div class="photo-upload-row">
+   <input type="file" id="selfie" accept="image/*">
+   <div class="photo-preview" id="selfiePreviewWrap" hidden>
+    <img id="selfiePreview" alt="Selfie preview">
+   </div>
+  </div>
+
+  <label>📸 Item Photo - FRONT:</label>
+  <div class="photo-upload-row">
+   <input type="file" id="itemFront" accept="image/*">
+   <div class="photo-preview" id="itemFrontPreviewWrap" hidden>
+    <img id="itemFrontPreview" alt="Item front preview">
+   </div>
+  </div>
+
+  <label>📸 Item Photo - BACK:</label>
+  <div class="photo-upload-row">
+   <input type="file" id="itemBack" accept="image/*">
+   <div class="photo-preview" id="itemBackPreviewWrap" hidden>
+    <img id="itemBackPreview" alt="Item back preview">
+   </div>
+  </div>
+
+  <label>📸 Item Photo - LEFT SIDE:</label>
+  <div class="photo-upload-row">
+   <input type="file" id="itemLeft" accept="image/*">
+   <div class="photo-preview" id="itemLeftPreviewWrap" hidden>
+    <img id="itemLeftPreview" alt="Item left side preview">
+   </div>
+  </div>
+
+  <label>📸 Item Photo - RIGHT SIDE:</label>
+  <div class="photo-upload-row">
+   <input type="file" id="itemRight" accept="image/*">
+   <div class="photo-preview" id="itemRightPreviewWrap" hidden>
+    <img id="itemRightPreview" alt="Item right side preview">
+   </div>
+  </div>
+
+  <label>🪪 Photo Of Your ID Card:</label>
+  <div class="photo-upload-row">
+   <input type="file" id="idPhoto" accept="image/*">
+   <div class="photo-preview" id="idPhotoPreviewWrap" hidden>
+    <img id="idPhotoPreview" alt="ID card preview">
+   </div>
+  </div>
+
+  <p style="font-size:13px;color:#A52A2A">
+   Your selfie and ID card must be separate, real photos.
+  </p>
+
+  <label style="display:flex;gap:10px;align-items:flex-start">
+   <input type="checkbox" id="consent" style="width:auto;margin-top:3px">
+   I agree to send my information and photos to M.B.B and K.B Pawn Shop
+   for this application.
+  </label>
+
+  <button id="sendBtn" onclick="submitRequest()">Send Application ✅</button>
+  <p id="formMsg"></p>
+
+  <div id="successBox" class="success">
+   <h2>✅ APPLICATION SENT</h2>
+   <p id="successText"></p>
+
+   <p>
+    📞 <b>Call us:</b><br>
+    <span class="phone">0772321110 or 0761413871</span>
+   </p>
+
+   <p>
+    📍 St. Michael Junction, Japen Freeway,
+    Grass Field Community, Montserrado County, Liberia.
+   </p>
+
+   <a id="waBtn" href="#" target="_blank"
+      rel="noopener"
+      style="display:block;background:#25D366;color:white;padding:15px;border-radius:10px;text-decoration:none;font-weight:bold;margin-top:10px">
+    💬 Notify Us On WhatsApp
+   </a>
+
+   <p class="small">
+    Please press the WhatsApp button and then press Send in WhatsApp.
+   </p>
+  </div>
+ </div>
+
+ <div id="rules" class="box">
+  <h2>📜 Rules</h2>
+  <p>
+   1. Bring your item and ID card.<br>
+   2. The agreed charge must be explained before you accept the money.<br>
+   3. For example, 10,000 LRD + 12% = 11,200 LRD.<br>
+   4. Pay on the agreed date to collect your item.
+  </p>
+
+  <p class="small">
+   All charges, late-payment terms and item-sale rules must be stated
+   in a written agreement and reviewed for compliance with Liberian law.
+  </p>
+ </div>
+</div>
+
+<div class="right-photo">
+ <img src="big-photo.jpg" alt="MBB Pawn Shop">
+</div>
+
+</div>
+
+<div class="box" style="text-align:center;background:#090C0B;color:white">
+ <h3 style="color:#D49A62">Contact M.B.B and K.B Pawn Shop</h3>
+
+ <p>📞 0772321110 | 0761413871</p>
+ <p>✉️ matthewbbarwu49@gmail.com</p>
+ <p>📍 St. Michael Junction, Japen Freeway, Grass Field Community, Liberia.</p>
+
+ <a href="https://wa.me/231772321110"
+    class="contact-social whatsapp"
+    target="_blank" rel="noopener">
+  WhatsApp
+ </a>
+
+ <a href="https://www.facebook.com/matthew.b.barwu.2025"
+    class="contact-social facebook"
+    target="_blank" rel="noopener">
+  Facebook
+ </a>
+
+ <a href="https://www.tiktok.com/@matthewbbarwu"
+    class="contact-social tiktok"
+    target="_blank" rel="noopener">
+  TikTok
+ </a>
+
+ <p style="font-size:12px;color:#ccc;margin-top:15px">
+  © M.B.B and K.B Pawn Shop. All rights reserved.
+ </p>
+</div>
 
 <script>
-/* YOUR EXISTING GOOGLE APPS SCRIPT CONNECTION */
+/* GOOGLE APPS SCRIPT CONNECTION */
 const GOOGLE_SCRIPT_URL =
 "https://script.google.com/macros/s/AKfycbxM4zOCtFQ4qy7k_eDfBscfyyVemjspNgEEBEqMs--7mDe4oTwUSINvkmXuuULGWqhC/exec";
 
 const SHOP_WHATSAPP = "231772321110";
 
 
-/* DATE OF BIRTH SELECTORS */
-function setupDobPicker() {
-  const daySelect = document.getElementById("dobDay");
-  const yearSelect = document.getElementById("dobYear");
+/* DATE OF BIRTH PICKER */
+function setupDobPicker(){
+ const daySelect = document.getElementById("dobDay");
+ const yearSelect = document.getElementById("dobYear");
 
-  for (let day = 1; day <= 31; day++) {
-    const option = document.createElement("option");
-    option.value = day;
-    option.textContent = String(day).padStart(2, "0");
-    daySelect.appendChild(option);
-  }
+ for(let day=1;day<=31;day++){
+  const option=document.createElement("option");
+  option.value=day;
+  option.textContent=String(day).padStart(2,"0");
+  daySelect.appendChild(option);
+ }
 
-  const currentYear = new Date().getFullYear();
+ const currentYear=new Date().getFullYear();
 
-  for (let year = currentYear; year >= 1900; year--) {
-    const option = document.createElement("option");
-    option.value = year;
-    option.textContent = year;
-    yearSelect.appendChild(option);
-  }
+ for(let year=currentYear;year>=1900;year--){
+  const option=document.createElement("option");
+  option.value=year;
+  option.textContent=year;
+  yearSelect.appendChild(option);
+ }
 
-  ["dobDay","dobMonth","dobYear"].forEach(id => {
-    document.getElementById(id).addEventListener("change", updateDob);
-  });
+ daySelect.addEventListener("change",updateDob);
+ document.getElementById("dobMonth").addEventListener("change",updateDob);
+ yearSelect.addEventListener("change",updateDob);
 }
 
-function updateDob() {
-  const day = Number(document.getElementById("dobDay").value);
-  const month = Number(document.getElementById("dobMonth").value);
-  const year = Number(document.getElementById("dobYear").value);
+function updateDob(){
+ const day=Number(document.getElementById("dobDay").value);
+ const month=Number(document.getElementById("dobMonth").value);
+ const year=Number(document.getElementById("dobYear").value);
 
-  const hiddenDob = document.getElementById("dob");
-  const message = document.getElementById("dobMessage");
+ const hiddenDob=document.getElementById("dob");
+ const message=document.getElementById("dobMessage");
 
-  hiddenDob.value = "";
+ hiddenDob.value="";
 
-  if (!day || !month || !year) {
-    message.textContent = "Select your day, month and year of birth.";
-    return;
-  }
+ if(!day || !month || !year){
+  message.textContent="Select your day, month and year of birth.";
+  return;
+ }
 
-  const selectedDate = new Date(year, month - 1, day);
-  const today = new Date();
-  today.setHours(23,59,59,999);
+ const selectedDate=new Date(year,month-1,day);
+ const today=new Date();
+ today.setHours(23,59,59,999);
 
-  const validDate =
-    selectedDate.getFullYear() === year &&
-    selectedDate.getMonth() === month - 1 &&
-    selectedDate.getDate() === day &&
-    selectedDate <= today;
+ const validDate=
+  selectedDate.getFullYear()===year &&
+  selectedDate.getMonth()===month-1 &&
+  selectedDate.getDate()===day &&
+  selectedDate<=today;
 
-  if (!validDate) {
-    message.textContent = "Please select a valid date of birth.";
-    return;
-  }
+ if(!validDate){
+  message.textContent="Please select a valid date of birth.";
+  return;
+ }
 
-  const formattedDay = String(day).padStart(2,"0");
-  const formattedMonth = String(month).padStart(2,"0");
+ const formattedDay=String(day).padStart(2,"0");
+ const formattedMonth=String(month).padStart(2,"0");
 
-  hiddenDob.value = `${year}-${formattedMonth}-${formattedDay}`;
+ hiddenDob.value=
+  year+"-"+formattedMonth+"-"+formattedDay;
 
-  message.textContent =
-    `Selected date: ${formattedDay}/${formattedMonth}/${year}. You can change it using the selectors.`;
+ message.textContent=
+  "Selected date: "+formattedDay+"/"+formattedMonth+"/"+year+
+  ". You can change it using the selectors.";
 }
 
 
 /* PHOTO PREVIEWS */
-const photoPreviewFields = [
-  "selfie",
-  "itemFront",
-  "itemBack",
-  "itemLeft",
-  "itemRight",
-  "idPhoto"
-];
+function setupPhotoPreviews(){
+ const photoFields=[
+  {input:"selfie",preview:"selfiePreview",wrap:"selfiePreviewWrap"},
+  {input:"itemFront",preview:"itemFrontPreview",wrap:"itemFrontPreviewWrap"},
+  {input:"itemBack",preview:"itemBackPreview",wrap:"itemBackPreviewWrap"},
+  {input:"itemLeft",preview:"itemLeftPreview",wrap:"itemLeftPreviewWrap"},
+  {input:"itemRight",preview:"itemRightPreview",wrap:"itemRightPreviewWrap"},
+  {input:"idPhoto",preview:"idPhotoPreview",wrap:"idPhotoPreviewWrap"}
+ ];
 
-function setupPhotoPreviews() {
-  photoPreviewFields.forEach(id => {
-    const input = document.getElementById(id);
-    const preview = document.getElementById(id + "Preview");
-    const wrapper = document.getElementById(id + "PreviewWrap");
-    const name = document.getElementById(id + "PreviewName");
+ photoFields.forEach(field=>{
+  const input=document.getElementById(field.input);
+  const preview=document.getElementById(field.preview);
+  const wrapper=document.getElementById(field.wrap);
 
-    let currentPreviewUrl = null;
+  let currentUrl=null;
 
-    input.addEventListener("change", () => {
-      const file = input.files && input.files[0];
+  input.addEventListener("change",()=>{
+   const file=input.files && input.files[0];
 
-      if (currentPreviewUrl) {
-        URL.revokeObjectURL(currentPreviewUrl);
-        currentPreviewUrl = null;
-      }
+   if(currentUrl){
+    URL.revokeObjectURL(currentUrl);
+    currentUrl=null;
+   }
 
-      if (!file) {
-        wrapper.hidden = true;
-        preview.removeAttribute("src");
-        name.textContent = "";
-        return;
-      }
+   if(!file){
+    wrapper.hidden=true;
+    preview.removeAttribute("src");
+    return;
+   }
 
-      if (!file.type.startsWith("image/")) {
-        input.value = "";
-        wrapper.hidden = true;
-        alert("Please select an image file.");
-        return;
-      }
+   if(!file.type.startsWith("image/")){
+    input.value="";
+    wrapper.hidden=true;
+    alert("Please select an image file.");
+    return;
+   }
 
-      currentPreviewUrl = URL.createObjectURL(file);
-      preview.src = currentPreviewUrl;
-      name.textContent = file.name;
-      wrapper.hidden = false;
-    });
+   currentUrl=URL.createObjectURL(file);
+   preview.src=currentUrl;
+   wrapper.hidden=false;
   });
+ });
 }
 
 
-/* CALCULATOR */
-function showMax() {
-  const value = Number(document.getElementById("itemValue").value);
-  const message = document.getElementById("maxMsg");
+function showMax(){
+ const value = Number(document.getElementById("itemValue").value);
+ const msg = document.getElementById("maxMsg");
 
-  if (!value || value <= 0) {
-    message.textContent = "Enter your item's estimated value to see the possible cash estimate.";
-    return;
-  }
-
-  const fifty = value * 0.50;
-  const sixty = value * 0.60;
-
-  message.innerHTML =
-    `<strong>Estimated cash range:</strong><br>` +
-    `50% estimate: LRD ${fifty.toLocaleString()}<br>` +
-    `60% estimate: LRD ${sixty.toLocaleString()}`;
+ if(value > 0){
+  msg.innerHTML =
+   "Your item value is " + value.toLocaleString() +
+   " LRD.<br>50% = " + (value*.5).toLocaleString() +
+   " LRD<br>60% = " + (value*.6).toLocaleString() + " LRD.";
 
   document.getElementById("formValue").value = value;
-  syncAmounts();
+ }
 }
 
-function showAgree() {
-  const value = Number(document.getElementById("itemValue").value);
-  const requested = Number(document.getElementById("wantMoney").value);
-  const box = document.getElementById("agreeBox");
+function showAgree(){
+ const want = Number(document.getElementById("wantMoney").value);
+ const value = Number(document.getElementById("itemValue").value);
+ const item = document.getElementById("itemType").value || "your item";
+ const box = document.getElementById("agreeBox");
 
-  document.getElementById("reqAmount").value = requested || "";
-  document.getElementById("formValue").value = value || "";
-  document.getElementById("reqTotal").value = "";
+ if(want <= 0){
+  box.style.display = "none";
+  return;
+ }
 
-  if (!value || !requested || requested <= 0) {
-    box.textContent = "Enter the item value and requested amount.";
-    return;
-  }
+ box.style.display = "block";
 
-  const maximum = value * 0.60;
+ if(value > 0 && want > value*.6){
+  box.innerHTML = "❌ The requested amount is above the 60% estimate.";
+  return;
+ }
 
-  if (requested > maximum) {
-    box.innerHTML =
-      "<strong>Please reduce your requested amount.</strong><br>" +
-      "The requested amount cannot be more than 60% of the estimated item value.";
-    return;
-  }
+ const total = want * 1.12;
 
-  const charge = requested * 0.12;
-  const total = requested + charge;
+ box.innerHTML =
+  "If you take <b>" + want.toLocaleString() + " LRD</b> for " + item +
+  ", the estimated 12% charge is " +
+  (want*.12).toLocaleString() + " LRD.<br>" +
+  "<b>Estimated total: " + total.toLocaleString() + " LRD.</b>";
 
-  document.getElementById("reqTotal").value = total.toFixed(2);
+ document.getElementById("reqAmount").value = want;
+ document.getElementById("reqTotal").value = total.toFixed(2);
+ document.getElementById("formItem").value = item;
 
-  box.innerHTML =
-    `<strong>Requested amount:</strong> LRD ${requested.toLocaleString()}<br>` +
-    `<strong>12% estimated charge:</strong> LRD ${charge.toLocaleString()}<br>` +
-    `<strong>Estimated payback:</strong> LRD ${total.toLocaleString()}`;
+ if(value > 0){
+  document.getElementById("formValue").value = value;
+ }
 }
 
-function syncAmounts() {
-  const requested = Number(document.getElementById("wantMoney").value);
-  document.getElementById("reqAmount").value = requested || "";
-  showAgree();
+function syncAmounts(){
+ const amount = Number(document.getElementById("reqAmount").value);
+
+ document.getElementById("wantMoney").value = amount;
+ document.getElementById("reqTotal").value =
+  amount > 0 ? (amount * 1.12).toFixed(2) : "";
 }
 
-
-/* IMAGE COMPRESSION AND UPLOAD PREPARATION */
-function readFile(file) {
-  return new Promise((resolve, reject) => {
-    const reader = new FileReader();
-
-    reader.onload = () => resolve(reader.result);
-    reader.onerror = () => reject(new Error("Could not read the selected photo."));
-
-    reader.readAsDataURL(file);
-  });
+function readFile(file){
+ return new Promise((resolve,reject)=>{
+  const reader = new FileReader();
+  reader.onload = e => resolve(e.target.result);
+  reader.onerror = () => reject(new Error("Could not read an image."));
+  reader.readAsDataURL(file);
+ });
 }
 
-async function preparePhoto(file) {
-  if (!file) {
-    throw new Error("One of the required photos is missing.");
-  }
+/* Reduce image size before upload */
+async function preparePhoto(file){
+ const dataUrl = await readFile(file);
 
-  if (!file.type.startsWith("image/")) {
-    throw new Error("Please select image files for all photo fields.");
-  }
+ return new Promise((resolve,reject)=>{
+  const img = new Image();
 
-  const dataUrl = await readFile(file);
+  img.onload = function(){
+   const maxSide = 1600;
+   const scale = Math.min(1,maxSide/Math.max(img.width,img.height));
+   const canvas = document.createElement("canvas");
 
-  return new Promise((resolve, reject) => {
-    const image = new Image();
+   canvas.width = Math.round(img.width*scale);
+   canvas.height = Math.round(img.height*scale);
 
-    image.onload = () => {
-      try {
-        const maxSize = 1600;
-        let width = image.width;
-        let height = image.height;
+   const ctx = canvas.getContext("2d");
+   ctx.drawImage(img,0,0,canvas.width,canvas.height);
 
-        if (width > maxSize || height > maxSize) {
-          const ratio = Math.min(maxSize / width, maxSize / height);
-          width = Math.round(width * ratio);
-          height = Math.round(height * ratio);
-        }
-
-        const canvas = document.createElement("canvas");
-        canvas.width = width;
-        canvas.height = height;
-
-        const context = canvas.getContext("2d");
-        context.drawImage(image, 0, 0, width, height);
-
-        const compressed = canvas.toDataURL("image/jpeg", 0.78);
-
-        resolve({
-          name: file.name.replace(/\.[^/.]+$/, "") + ".jpg",
-          data: compressed
-        });
-      } catch (error) {
-        reject(error);
-      }
-    };
-
-    image.onerror = () => reject(new Error("A selected photo could not be processed."));
-    image.src = dataUrl;
-  });
-}
-
-
-/* APPLICATION SUBMISSION */
-async function submitRequest(event) {
-  event.preventDefault();
-
-  const form = document.getElementById("applicationForm");
-  const message = document.getElementById("formMsg");
-  const button = document.getElementById("sendBtn");
-  const successBox = document.getElementById("successBox");
-
-  successBox.style.display = "none";
-  message.textContent = "";
-
-  if (!form.reportValidity()) {
-    return;
-  }
-
-  const fullName = document.getElementById("fullName").value.trim();
-  const phone = document.getElementById("custPhone").value.trim();
-  const dob = document.getElementById("dob").value;
-  const location = document.getElementById("location").value.trim();
-  const itemName = document.getElementById("formItem").value.trim();
-  const itemType = document.getElementById("itemType").value;
-  const itemValue = Number(document.getElementById("formValue").value);
-  const amountRequested = Number(document.getElementById("reqAmount").value);
-  const estimatedPayback = Number(document.getElementById("reqTotal").value);
-
-  if (!dob) {
-    message.textContent = "Please select a valid date of birth.";
-    return;
-  }
-
-  if (!itemType) {
-    message.textContent = "Please select an item type in the calculator.";
-    return;
-  }
-
-  if (!itemValue || itemValue <= 0) {
-    message.textContent = "Please enter a valid item value.";
-    return;
-  }
-
-  if (!amountRequested || amountRequested <= 0) {
-    message.textContent = "Please enter the amount you are requesting.";
-    return;
-  }
-
-  if (amountRequested > itemValue * 0.60) {
-    message.textContent = "The requested amount cannot be more than 60% of the item value.";
-    return;
-  }
-
-  const expectedPayback = amountRequested * 1.12;
-
-  if (Math.abs(estimatedPayback - expectedPayback) > 0.02) {
-    message.textContent = "Please check the calculator and requested amount again.";
-    return;
-  }
-
-  const photoFiles = {
-    selfie: document.getElementById("selfie").files[0],
-    front: document.getElementById("itemFront").files[0],
-    back: document.getElementById("itemBack").files[0],
-    left: document.getElementById("itemLeft").files[0],
-    right: document.getElementById("itemRight").files[0],
-    idPhoto: document.getElementById("idPhoto").files[0]
+   resolve({
+    name:file.name.replace(/\.[^/.]+$/,"")+".jpg",
+    data:canvas.toDataURL("image/jpeg",0.78)
+   });
   };
 
-  if (Object.values(photoFiles).some(file => !file)) {
-    message.textContent = "Please select all six required photos.";
-    return;
+  img.onerror = () => reject(new Error("Image could not be prepared."));
+  img.src = dataUrl;
+ });
+}
+
+async function submitRequest(){
+ const btn = document.getElementById("sendBtn");
+ const msg = document.getElementById("formMsg");
+
+ const name = document.getElementById("fullName").value.trim();
+ const phone = document.getElementById("custPhone").value.trim();
+ const dob = document.getElementById("dob").value.trim();
+ const location = document.getElementById("location").value.trim();
+
+ const item = document.getElementById("formItem").value.trim() ||
+              document.getElementById("itemType").value.trim();
+
+ const value = document.getElementById("formValue").value ||
+               document.getElementById("itemValue").value;
+
+ const amount = document.getElementById("reqAmount").value;
+ const total = document.getElementById("reqTotal").value;
+
+ const fileInputs = {
+  selfie:"selfie",
+  front:"itemFront",
+  back:"itemBack",
+  left:"itemLeft",
+  right:"itemRight",
+  idPhoto:"idPhoto"
+ };
+
+ if(!name || !phone || !dob || !location || !item ||
+    !value || !amount || Number(amount)<=0){
+  msg.innerHTML = "<b style='color:red'>Please fill in all information.</b>";
+  return;
+ }
+
+ /* Check that the selected date is valid */
+ const dateMatch=dob.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+
+ if(!dateMatch){
+  msg.innerHTML="<b style='color:red'>Please select your complete date of birth.</b>";
+  return;
+ }
+
+ const year=Number(dateMatch[1]);
+ const month=Number(dateMatch[2]);
+ const day=Number(dateMatch[3]);
+ const dateCheck=new Date(year,month-1,day);
+
+ if(dateCheck.getFullYear()!==year ||
+    dateCheck.getMonth()!==month-1 ||
+    dateCheck.getDate()!==day ||
+    dateCheck>new Date()){
+  msg.innerHTML="<b style='color:red'>Please select a valid date of birth.</b>";
+  return;
+ }
+
+ if(Number(amount)>Number(value)*0.6){
+  msg.innerHTML = "<b style='color:red'>The requested amount is above the 60% estimate.</b>";
+  return;
+ }
+
+ if(!document.getElementById("consent").checked){
+  msg.innerHTML = "<b style='color:red'>Please agree before sending your application.</b>";
+  return;
+ }
+
+ const files = {};
+
+ for(const key in fileInputs){
+  const input = document.getElementById(fileInputs[key]);
+
+  if(!input.files || !input.files[0]){
+   msg.innerHTML = "<b style='color:red'>Please upload all six required photos.</b>";
+   return;
   }
 
-  if (!document.getElementById("consent").checked) {
-    message.textContent = "Please confirm the information before submitting.";
-    return;
+  files[key] = input.files[0];
+ }
+
+ if(files.selfie.name === files.idPhoto.name &&
+    files.selfie.size === files.idPhoto.size){
+  msg.innerHTML = "<b style='color:red'>Your selfie and ID photo must be separate photos.</b>";
+  return;
+ }
+
+ btn.disabled = true;
+ btn.textContent = "Sending application...";
+ msg.textContent = "Preparing your information and photos. Please wait.";
+
+ try{
+  const photos = {};
+
+  for(const key in files){
+   photos[key] = await preparePhoto(files[key]);
   }
 
-  button.disabled = true;
-  button.textContent = "PREPARING APPLICATION...";
-  message.textContent = "Please wait. Preparing your photos...";
+  const payload = {
+   fullName:name,
+   phone:phone,
+   dob:dob,
+   location:location,
+   itemName:item,
+   itemType:item,
+   itemValue:value,
+   amountRequested:amount,
+   estimatedPayback:total,
+   photos:photos
+  };
 
-  try {
-    const photos = {};
+  await fetch(GOOGLE_SCRIPT_URL,{
+   method:"POST",
+   mode:"no-cors",
+   headers:{
+    "Content-Type":"text/plain;charset=utf-8"
+   },
+   body:JSON.stringify(payload)
+  });
 
-    for (const [key, file] of Object.entries(photoFiles)) {
-      photos[key] = await preparePhoto(file);
-    }
+  msg.innerHTML =
+   "<b style='color:#08765A'>Your application has been sent for processing.</b>" +
+   "<br>Please notify the shop using WhatsApp.";
 
-    const payload = {
-      fullName: fullName,
-      phone: phone,
-      dob: dob,
-      location: location,
-      itemName: itemName,
-      itemType: itemType,
-      itemValue: itemValue,
-      amountRequested: amountRequested,
-      estimatedPayback: estimatedPayback,
-      photos: photos
-    };
+  document.getElementById("successText").textContent =
+   "Thank you, " + name +
+   ". Your application has been submitted. Please contact the shop to confirm receipt.";
 
-    message.textContent = "Sending your application to the shop...";
+  const whatsappMessage =
+   "Hello M.B.B and K.B Pawn Shop. I have submitted an application on your website." +
+   "\nName: " + name +
+   "\nPhone: " + phone +
+   "\nItem: " + item +
+   "\nAmount requested: " + amount + " LRD." +
+   "\nPlease confirm receipt.";
 
-    button.textContent = "SUBMITTING...";
+  document.getElementById("waBtn").href =
+   "https://wa.me/" + SHOP_WHATSAPP +
+   "?text=" + encodeURIComponent(whatsappMessage);
 
-    /*
-      Keep this request format connected to your existing Apps Script.
-      The browser cannot read the response when using no-cors.
-    */
-    await fetch(GOOGLE_SCRIPT_URL, {
-      method: "POST",
-      mode: "no-cors",
-      body: JSON.stringify(payload)
-    });
+  document.getElementById("successBox").style.display = "block";
+  document.getElementById("successBox").scrollIntoView({behavior:"smooth"});
 
-    message.textContent = "Your application has been sent. Preparing WhatsApp...";
-
-    const whatsappMessage =
-      "NEW PAWN SHOP APPLICATION\n\n" +
-      "Customer: " + fullName + "\n" +
-      "Phone: " + phone + "\n" +
-      "Date of Birth: " + dob + "\n" +
-      "Location: " + location + "\n" +
-      "Item: " + itemName + "\n" +
-      "Item Type: " + itemType + "\n" +
-      "Item Value: LRD " + itemValue.toLocaleString() + "\n" +
-      "Amount Requested: LRD " + amountRequested.toLocaleString() + "\n" +
-      "Estimated Payback: LRD " + estimatedPayback.toLocaleString() + "\n\n" +
-      "Please review the application and photos in the business records.";
-
-    const whatsappLink =
-      "https://wa.me/" + SHOP_WHATSAPP +
-      "?text=" + encodeURIComponent(whatsappMessage);
-
-    document.getElementById("successText").textContent =
-      "Your application has been submitted. Please continue to WhatsApp to notify the shop. The shop will review your application before making any decision.";
-
-    document.getElementById("waBtn").href = whatsappLink;
-
-    successBox.style.display = "block";
-    message.textContent = "Application submission process completed.";
-
-    button.textContent = "APPLICATION SUBMITTED";
-
-    successBox.scrollIntoView({ behavior: "smooth", block: "center" });
-
-    window.open(whatsappLink, "_blank");
-
-  } catch (error) {
-    console.error(error);
-
-    message.textContent =
-      "We could not complete the submission. Please check your internet connection and try again.";
-
-    button.disabled = false;
-    button.textContent = "SUBMIT APPLICATION";
-  }
+ }catch(error){
+  msg.innerHTML =
+   "<b style='color:red'>We could not send your application. Please check your internet connection and try again.</b>";
+ }finally{
+  btn.disabled = false;
+  btn.textContent = "Send Application";
+ }
 }
 
 
-/* START THE PAGE FEATURES */
-document.addEventListener("DOMContentLoaded", () => {
-  setupDobPicker();
-  setupPhotoPreviews();
+/* START DATE PICKER AND PHOTO PREVIEWS */
+document.addEventListener("DOMContentLoaded",()=>{
+ setupDobPicker();
+ setupPhotoPreviews();
 });
 </script>
 
